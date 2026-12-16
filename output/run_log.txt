@@ -1,411 +1,3 @@
-[2026-11-20 16:39:33] 银行ETF: 收盘 1.533 | PE 7.71 分位 1Y 99.6% / 3Y 99.9% / 5Y 99.9% (n=250/750/1250) | 官方PE 2940条 | 决策 60分[100%] 状态「持有观察」| 闸门 warn（数据源降级）
-[2026-11-20 16:39:33] 银行ETF: 价格历史已积累 1330 条 -> price_history_516310.csv
-[2026-11-20 16:39:33] 银行ETF: 指数历史已积累 5315 条 -> index_history_399986.csv
-[2026-11-20 16:39:38] [数据源] 东财ETF行情 2次尝试均失败: Push2RateLimitError: 东方财富 push2 行情服务器断开了连接，通常是短时间内请求过多，当前 IP 被临时限流。首次限流一般约 5 分钟后恢复，反复触发后可能需要 40 分钟以上；等待期间不要重复调用东方财富的行情接口，否则会延长限流。
-[2026-11-20 16:39:38] 东财ETF行情不可用，尝试腾讯源
-[2026-11-20 16:39:48] 煤炭ETF: 收盘 1.161 | PE 16.43 分位 1Y 41.8% / 3Y 80.6% / 5Y 88.4% (n=250/750/1250) | 官方PE 3822条 | 决策 34分[100%] 状态「暂停新增」| 闸门 warn（数据源降级）
-[2026-11-20 16:39:48] 煤炭ETF: 价格历史已积累 1632 条 -> price_history_515220.csv
-[2026-11-20 16:39:48] 煤炭ETF: 指数历史已积累 5315 条 -> index_history_000820.csv
-[2026-11-20 16:39:51] [数据源] 东财ETF行情 2次尝试均失败: Push2RateLimitError: 东方财富 push2 行情服务器断开了连接，通常是短时间内请求过多，当前 IP 被临时限流。首次限流一般约 5 分钟后恢复，反复触发后可能需要 40 分钟以上；等待期间不要重复调用东方财富的行情接口，否则会延长限流。
-[2026-11-20 16:39:51] 东财ETF行情不可用，尝试腾讯源
-[2026-11-20 16:39:56] [数据源] 东财指数行情 2次尝试均失败: AttributeError: index_zh_a_hist 已在 1.20.44 更名为 index_zh_hist_em，请改用 ak.index_zh_hist_em；参数与返回的列也可能有调整，用 ak.interface_info("index_zh_hist
-[2026-11-20 16:39:56] 东财指数行情不可用，尝试新浪源
-[2026-11-20 16:39:56] [数据源] 新浪指数行情 1次尝试均失败: AttributeError: stock_zh_index_daily 已在 1.20.44 更名为 index_zh_daily_sina，请改用 ak.index_zh_daily_sina；参数与返回的列也可能有调整，用 ak.interface_info("in
-[2026-11-20 16:39:56] 新浪指数行情不可用，尝试腾讯源
-[2026-11-20 16:39:56] [数据源] 腾讯指数行情 1次尝试均失败: AttributeError: stock_zh_index_daily_tx 已在 1.20.44 更名为 index_zh_daily_tx，请改用 ak.index_zh_daily_tx；参数与返回的列也可能有调整，用 ak.interface_info("ind
-[2026-11-20 16:39:56] 自由现金流ETF 指数日线缺失，停止生成日频PE估算，避免复权ETF价格冒充指数点位
-[2026-11-20 16:39:56] 自由现金流ETF 日频PE序列不足(样本0)，分位不可用
-[2026-11-20 16:40:02] 自由现金流ETF: 收盘 1.134 | PE 12.97 分位 1Y None% / 3Y None% / 5Y None% (n=None/None/None) | 官方PE 2829条 | 决策 64分[100%] 状态「正常定投」| 闸门 warn（估值口径陈旧 16 天；数据源降级）
-[2026-11-20 16:40:02] 自由现金流ETF: 价格历史已积累 422 条 -> price_history_159201.csv
-[2026-11-20 16:40:06] [数据源] 东财ETF行情 2次尝试均失败: Push2RateLimitError: 东方财富 push2 行情服务器断开了连接，通常是短时间内请求过多，当前 IP 被临时限流。首次限流一般约 5 分钟后恢复，反复触发后可能需要 40 分钟以上；等待期间不要重复调用东方财富的行情接口，否则会延长限流。
-[2026-11-20 16:40:06] 东财ETF行情不可用，尝试腾讯源
-[2026-11-20 16:40:13] 红利低波ETF: 收盘 1.244 | PE 8.82 分位 1Y 100.0% / 3Y 100.0% / 5Y 100.0% (n=250/750/1250) | 官方PE 3292条 | 决策 60分[100%] 状态「持有观察」| 闸门 warn（数据源降级）
-[2026-11-20 16:40:13] 红利低波ETF: 价格历史已积累 709 条 -> price_history_563020.csv
-[2026-11-20 16:40:13] 红利低波ETF: 指数历史已积累 5073 条 -> index_history_H30269.csv
-[2026-11-20 16:40:13] 组合相关性(近249个交易日日收益): {'沪深300ETF×中证A500ETF': 0.976, '沪深300ETF×国债ETF': -0.122, '沪深300ETF×货币ETF': -0.047, '沪深300ETF×黄金ETF': 0.467, '沪深300ETF×红利ETF': 0.264, '沪深300ETF×银行ETF': -0.177, '沪深300ETF×煤炭ETF': 0.121, '沪深300ETF×自由现金流ETF': 0.508, '沪深300ETF×红利低波ETF': 0.017, '中证A500ETF×国债ETF': -0.102, '中证A500ETF×货币ETF': -0.064, '中证A500ETF×黄金ETF': 0.478, '中证A500ETF×红利ETF': 0.19, '中证A500ETF×银行ETF': -0.294, '中证A500ETF×煤炭ETF': 0.074, '中证A500ETF×自由现金流ETF': 0.466, '中证A500ETF×红利低波ETF': -0.091, '国债ETF×货币ETF': 0.012, '国债ETF×黄金ETF': 0.026, '国债ETF×红利ETF': 0.001, '国债ETF×银行ETF': 0.014, '国债ETF×煤炭ETF': 0.025, '国债ETF×自由现金流ETF': -0.048, '国债ETF×红利低波ETF': 0.047, '货币ETF×黄金ETF': -0.003, '货币ETF×红利ETF': -0.032, '货币ETF×银行ETF': 0.029, '货币ETF×煤炭ETF': 0.007, '货币ETF×自由现金流ETF': -0.04, '货币ETF×红利低波ETF': 0.01, '黄金ETF×红利ETF': 0.354, '黄金ETF×银行ETF': 0.078, '黄金ETF×煤炭ETF': 0.147, '黄金ETF×自由现金流ETF': 0.542, '黄金ETF×红利低波ETF': 0.249, '红利ETF×银行ETF': 0.52, '红利ETF×煤炭ETF': 0.733, '红利ETF×自由现金流ETF': 0.756, '红利ETF×红利低波ETF': 0.752, '银行ETF×煤炭ETF': 0.213, '银行ETF×自由现金流ETF': 0.261, '银行ETF×红利低波ETF': 0.845, '煤炭ETF×自由现金流ETF': 0.531, '煤炭ETF×红利低波ETF': 0.432, '自由现金流ETF×红利低波ETF': 0.561, '_n': 249}
-[2026-11-20 16:40:14] 组合风险引擎: 年化波动 9.759% / MDD -7.851% / 压力情景 6 个
-[2026-11-20 16:40:14] 三层纪律: 维持 / 限制加仓 / 无触发
-[2026-11-20 16:40:36] ETF质量评估: 10 只 / 持仓穿透重合对 20 个
-[2026-11-20 16:40:36] 策略研究: 2 只核心标的六基准+滚动验证完成
-[2026-11-20 16:40:39] V5 分层完成: 评分 10 只 / 风险 低风险 / 决策 10 条（暂停 0）/ 库表 20 / 验收 9/10 通过
-[2026-11-20 16:40:39] 看板已生成: /home/runner/work/etf-monitor-V3/etf-monitor-V3/output/etf_dashboard.html
-[2026-11-23 16:56:55] [数据源] 东财指数行情 2次尝试均失败: AttributeError: index_zh_a_hist 已在 1.20.44 更名为 index_zh_hist_em，请改用 ak.index_zh_hist_em；参数与返回的列也可能有调整，用 ak.interface_info("index_zh_hist
-[2026-11-23 16:56:55] 东财指数行情不可用，尝试新浪源
-[2026-11-23 16:56:55] [数据源] 新浪指数行情 1次尝试均失败: AttributeError: stock_zh_index_daily 已在 1.20.44 更名为 index_zh_daily_sina，请改用 ak.index_zh_daily_sina；参数与返回的列也可能有调整，用 ak.interface_info("in
-[2026-11-23 16:56:55] 新浪指数行情不可用，尝试腾讯源
-[2026-11-23 16:56:55] [数据源] 腾讯指数行情 1次尝试均失败: AttributeError: stock_zh_index_daily_tx 已在 1.20.44 更名为 index_zh_daily_tx，请改用 ak.index_zh_daily_tx；参数与返回的列也可能有调整，用 ak.interface_info("ind
-[2026-11-23 16:57:00] 创业板红利比计算失败（创业板指/中证红利行情缺失）
-[2026-11-23 16:57:00] [数据源] 10Y国债收益率获取失败: AttributeError: bond_zh_us_rate 已在 1.20.41 更名为 bond_zh_us_yield_em，请改用 ak.bond_zh_us_yield_em；参数与返回的列也可能有调整，用 ak.interface_info("bond_zh
-[2026-11-23 16:57:00] [数据源] LPR获取失败: AttributeError: macro_china_lpr 已在 1.20.48 更名为 interest_rate_lpr_em，请改用 ak.interest_rate_lpr_em；参数与返回的列也可能有调整，用 ak.interface_info("inter
-[2026-11-23 16:57:00] [数据源] 两市成交额获取失败: AttributeError: stock_zh_index_daily_tx 已在 1.20.44 更名为 index_zh_daily_tx，请改用 ak.index_zh_daily_tx；参数与返回的列也可能有调整，用 ak.interface_info("ind
-[2026-11-23 16:57:05] [数据源] 东财指数行情 2次尝试均失败: AttributeError: index_zh_a_hist 已在 1.20.44 更名为 index_zh_hist_em，请改用 ak.index_zh_hist_em；参数与返回的列也可能有调整，用 ak.interface_info("index_zh_hist
-[2026-11-23 16:57:05] 东财指数行情不可用，尝试新浪源
-[2026-11-23 16:57:05] [数据源] 新浪指数行情 1次尝试均失败: AttributeError: stock_zh_index_daily 已在 1.20.44 更名为 index_zh_daily_sina，请改用 ak.index_zh_daily_sina；参数与返回的列也可能有调整，用 ak.interface_info("in
-[2026-11-23 16:57:05] 新浪指数行情不可用，尝试腾讯源
-[2026-11-23 16:57:05] [数据源] 腾讯指数行情 1次尝试均失败: AttributeError: stock_zh_index_daily_tx 已在 1.20.44 更名为 index_zh_daily_tx，请改用 ak.index_zh_daily_tx；参数与返回的列也可能有调整，用 ak.interface_info("ind
-[2026-11-23 16:57:05] 沪深300ETF 指数日线缺失，停止生成日频PE估算，避免复权ETF价格冒充指数点位
-[2026-11-23 16:57:05] 沪深300ETF 日频PE序列不足(样本0)，分位不可用
-[2026-11-23 16:57:05] 沪深300ETF: 收盘 4.023 | PE 13.09 分位 1Y None% / 3Y None% / 5Y None% (n=None/None/None) | 官方PE 3825条 | 决策 35分[100%] 状态「暂停新增」| 闸门 warn（数据源降级）
-[2026-11-23 16:57:05] 沪深300ETF: 价格历史已积累 1223 条 -> price_history_510300.csv
-[2026-11-23 16:57:09] [数据源] 东财ETF行情 2次尝试均失败: Push2RateLimitError: 东方财富 push2 行情服务器断开了连接，通常是短时间内请求过多，当前 IP 被临时限流。首次限流一般约 5 分钟后恢复，反复触发后可能需要 40 分钟以上；等待期间不要重复调用东方财富的行情接口，否则会延长限流。
-[2026-11-23 16:57:09] 东财ETF行情不可用，尝试腾讯源
-[2026-11-23 16:57:14] [数据源] 东财指数行情 2次尝试均失败: AttributeError: index_zh_a_hist 已在 1.20.44 更名为 index_zh_hist_em，请改用 ak.index_zh_hist_em；参数与返回的列也可能有调整，用 ak.interface_info("index_zh_hist
-[2026-11-23 16:57:14] 东财指数行情不可用，尝试新浪源
-[2026-11-23 16:57:14] [数据源] 新浪指数行情 1次尝试均失败: AttributeError: stock_zh_index_daily 已在 1.20.44 更名为 index_zh_daily_sina，请改用 ak.index_zh_daily_sina；参数与返回的列也可能有调整，用 ak.interface_info("in
-[2026-11-23 16:57:14] 新浪指数行情不可用，尝试腾讯源
-[2026-11-23 16:57:14] [数据源] 腾讯指数行情 1次尝试均失败: AttributeError: stock_zh_index_daily_tx 已在 1.20.44 更名为 index_zh_daily_tx，请改用 ak.index_zh_daily_tx；参数与返回的列也可能有调整，用 ak.interface_info("ind
-[2026-11-23 16:57:14] 中证A500ETF 指数日线缺失，停止生成日频PE估算，避免复权ETF价格冒充指数点位
-[2026-11-23 16:57:14] 中证A500ETF 日频PE序列不足(样本0)，分位不可用
-[2026-11-23 16:57:14] 中证A500ETF: 收盘 1.000 | PE 31.31 分位 1Y None% / 3Y None% / 5Y None% (n=None/None/None) | 官方PE 899条 | 决策 55分[100%] 状态「暂停新增」| 闸门 warn（数据源降级）
-[2026-11-23 16:57:14] 中证A500ETF: 价格历史已积累 489 条 -> price_history_512050.csv
-[2026-11-23 16:57:18] [数据源] 东财ETF行情 2次尝试均失败: Push2RateLimitError: 东方财富 push2 行情服务器断开了连接，通常是短时间内请求过多，当前 IP 被临时限流。首次限流一般约 5 分钟后恢复，反复触发后可能需要 40 分钟以上；等待期间不要重复调用东方财富的行情接口，否则会延长限流。
-[2026-11-23 16:57:18] 东财ETF行情不可用，尝试腾讯源
-[2026-11-23 16:57:27] [数据源] 东财指数行情 2次尝试均失败: AttributeError: index_zh_a_hist 已在 1.20.44 更名为 index_zh_hist_em，请改用 ak.index_zh_hist_em；参数与返回的列也可能有调整，用 ak.interface_info("index_zh_hist
-[2026-11-23 16:57:27] 东财指数行情不可用，尝试新浪源
-[2026-11-23 16:57:27] [数据源] 新浪指数行情 1次尝试均失败: AttributeError: stock_zh_index_daily 已在 1.20.44 更名为 index_zh_daily_sina，请改用 ak.index_zh_daily_sina；参数与返回的列也可能有调整，用 ak.interface_info("in
-[2026-11-23 16:57:27] 新浪指数行情不可用，尝试腾讯源
-[2026-11-23 16:57:27] [数据源] 腾讯指数行情 1次尝试均失败: AttributeError: stock_zh_index_daily_tx 已在 1.20.44 更名为 index_zh_daily_tx，请改用 ak.index_zh_daily_tx；参数与返回的列也可能有调整，用 ak.interface_info("ind
-[2026-11-23 16:57:27] 国债ETF 指数日线缺失，停止生成日频PE估算，避免复权ETF价格冒充指数点位
-[2026-11-23 16:57:27] 国债ETF 日频PE序列不足(样本0)，分位不可用
-[2026-11-23 16:57:27] 国债ETF: 收盘 141.411 | PE 19.9 分位 1Y None% / 3Y None% / 5Y None% (n=None/None/None) | 官方PE 3823条 | 决策 80分[100%] 状态「允许分批加仓」| 闸门 warn（数据源降级）
-[2026-11-23 16:57:27] 国债ETF: 价格历史已积累 3319 条 -> price_history_511010.csv
-[2026-11-23 16:57:31] [数据源] 东财ETF行情 2次尝试均失败: Push2RateLimitError: 东方财富 push2 行情服务器断开了连接，通常是短时间内请求过多，当前 IP 被临时限流。首次限流一般约 5 分钟后恢复，反复触发后可能需要 40 分钟以上；等待期间不要重复调用东方财富的行情接口，否则会延长限流。
-[2026-11-23 16:57:31] 东财ETF行情不可用，尝试腾讯源
-[2026-11-23 16:57:40] [数据源] 东财指数行情 2次尝试均失败: AttributeError: index_zh_a_hist 已在 1.20.44 更名为 index_zh_hist_em，请改用 ak.index_zh_hist_em；参数与返回的列也可能有调整，用 ak.interface_info("index_zh_hist
-[2026-11-23 16:57:40] 东财指数行情不可用，尝试新浪源
-[2026-11-23 16:57:40] [数据源] 新浪指数行情 1次尝试均失败: AttributeError: stock_zh_index_daily 已在 1.20.44 更名为 index_zh_daily_sina，请改用 ak.index_zh_daily_sina；参数与返回的列也可能有调整，用 ak.interface_info("in
-[2026-11-23 16:57:40] 新浪指数行情不可用，尝试腾讯源
-[2026-11-23 16:57:40] [数据源] 腾讯指数行情 1次尝试均失败: AttributeError: stock_zh_index_daily_tx 已在 1.20.44 更名为 index_zh_daily_tx，请改用 ak.index_zh_daily_tx；参数与返回的列也可能有调整，用 ak.interface_info("ind
-[2026-11-23 16:57:40] 货币ETF 指数日线缺失，停止生成日频PE估算，避免复权ETF价格冒充指数点位
-[2026-11-23 16:57:40] 货币ETF 日频PE序列不足(样本0)，分位不可用
-[2026-11-23 16:57:40] 货币ETF: 收盘 100.992 | PE None 分位 1Y None% / 3Y None% / 5Y None% (n=None/None/None) | 官方PE 0条 | 决策 100分[67%] 状态「持有观察」| 闸门 warn（估值数据不足（官方PE 0 条）；数据源降级）
-[2026-11-23 16:57:40] 货币ETF: 价格历史已积累 3249 条 -> price_history_511880.csv
-[2026-11-23 16:57:43] [数据源] 东财ETF行情 2次尝试均失败: Push2RateLimitError: 东方财富 push2 行情服务器断开了连接，通常是短时间内请求过多，当前 IP 被临时限流。首次限流一般约 5 分钟后恢复，反复触发后可能需要 40 分钟以上；等待期间不要重复调用东方财富的行情接口，否则会延长限流。
-[2026-11-23 16:57:43] 东财ETF行情不可用，尝试腾讯源
-[2026-11-23 16:57:52] [数据源] 东财指数行情 2次尝试均失败: AttributeError: index_zh_a_hist 已在 1.20.44 更名为 index_zh_hist_em，请改用 ak.index_zh_hist_em；参数与返回的列也可能有调整，用 ak.interface_info("index_zh_hist
-[2026-11-23 16:57:52] 东财指数行情不可用，尝试新浪源
-[2026-11-23 16:57:52] [数据源] 新浪指数行情 1次尝试均失败: AttributeError: stock_zh_index_daily 已在 1.20.44 更名为 index_zh_daily_sina，请改用 ak.index_zh_daily_sina；参数与返回的列也可能有调整，用 ak.interface_info("in
-[2026-11-23 16:57:52] 新浪指数行情不可用，尝试腾讯源
-[2026-11-23 16:57:52] [数据源] 腾讯指数行情 1次尝试均失败: AttributeError: stock_zh_index_daily_tx 已在 1.20.44 更名为 index_zh_daily_tx，请改用 ak.index_zh_daily_tx；参数与返回的列也可能有调整，用 ak.interface_info("ind
-[2026-11-23 16:57:52] 黄金ETF 指数日线缺失，停止生成日频PE估算，避免复权ETF价格冒充指数点位
-[2026-11-23 16:57:52] 黄金ETF 日频PE序列不足(样本0)，分位不可用
-[2026-11-23 16:57:52] 黄金ETF: 收盘 7.282 | PE None 分位 1Y None% / 3Y None% / 5Y None% (n=None/None/None) | 官方PE 0条 | 决策 38分[67%] 状态「暂停新增」| 闸门 warn（估值数据不足（官方PE 0 条）；数据源降级）
-[2026-11-23 16:57:52] 黄金ETF: 价格历史已积累 3237 条 -> price_history_518880.csv
-[2026-11-23 16:57:56] [数据源] 东财ETF行情 2次尝试均失败: Push2RateLimitError: 东方财富 push2 行情服务器断开了连接，通常是短时间内请求过多，当前 IP 被临时限流。首次限流一般约 5 分钟后恢复，反复触发后可能需要 40 分钟以上；等待期间不要重复调用东方财富的行情接口，否则会延长限流。
-[2026-11-23 16:57:56] 东财ETF行情不可用，尝试腾讯源
-[2026-11-23 16:58:04] 红利ETF: 收盘 1.357 | PE 9.41 分位 1Y 100.0% / 3Y 100.0% / 5Y 100.0% (n=250/750/1250) | 官方PE 3823条 | 决策 46分[100%] 状态「持有观察」| 闸门 warn（数据源降级）
-[2026-11-23 16:58:04] 红利ETF: 价格历史已积累 1677 条 -> price_history_515180.csv
-[2026-11-23 16:58:04] 红利ETF: 指数历史已积累 5316 条 -> index_history_000922.csv
-[2026-11-23 16:58:09] [数据源] 东财ETF行情 2次尝试均失败: Push2RateLimitError: 东方财富 push2 行情服务器断开了连接，通常是短时间内请求过多，当前 IP 被临时限流。首次限流一般约 5 分钟后恢复，反复触发后可能需要 40 分钟以上；等待期间不要重复调用东方财富的行情接口，否则会延长限流。
-[2026-11-23 16:58:09] 东财ETF行情不可用，尝试腾讯源
-[2026-11-23 16:58:15] 银行ETF: 收盘 1.520 | PE 7.85 分位 1Y 100.0% / 3Y 100.0% / 5Y 100.0% (n=250/750/1250) | 官方PE 2941条 | 决策 60分[100%] 状态「持有观察」| 闸门 warn（数据源降级）
-[2026-11-23 16:58:15] 银行ETF: 价格历史已积累 1331 条 -> price_history_516310.csv
-[2026-11-23 16:58:15] 银行ETF: 指数历史已积累 5316 条 -> index_history_399986.csv
-[2026-11-23 16:58:19] [数据源] 东财ETF行情 2次尝试均失败: Push2RateLimitError: 东方财富 push2 行情服务器断开了连接，通常是短时间内请求过多，当前 IP 被临时限流。首次限流一般约 5 分钟后恢复，反复触发后可能需要 40 分钟以上；等待期间不要重复调用东方财富的行情接口，否则会延长限流。
-[2026-11-23 16:58:19] 东财ETF行情不可用，尝试腾讯源
-[2026-11-23 16:58:34] 煤炭ETF: 收盘 1.161 | PE 16.6 分位 1Y 44.2% / 3Y 81.4% / 5Y 88.9% (n=250/750/1250) | 官方PE 3823条 | 决策 34分[100%] 状态「暂停新增」| 闸门 warn（数据源降级）
-[2026-11-23 16:58:34] 煤炭ETF: 价格历史已积累 1632 条 -> price_history_515220.csv
-[2026-11-23 16:58:34] 煤炭ETF: 指数历史已积累 5316 条 -> index_history_000820.csv
-[2026-11-23 16:58:49] [数据源] 东财ETF行情 2次尝试均失败: Push2RateLimitError: 东方财富 push2 行情服务器断开了连接，通常是短时间内请求过多，当前 IP 被临时限流。首次限流一般约 5 分钟后恢复，反复触发后可能需要 40 分钟以上；等待期间不要重复调用东方财富的行情接口，否则会延长限流。
-[2026-11-23 16:58:49] 东财ETF行情不可用，尝试腾讯源
-[2026-11-23 16:58:54] [数据源] 东财指数行情 2次尝试均失败: AttributeError: index_zh_a_hist 已在 1.20.44 更名为 index_zh_hist_em，请改用 ak.index_zh_hist_em；参数与返回的列也可能有调整，用 ak.interface_info("index_zh_hist
-[2026-11-23 16:58:54] 东财指数行情不可用，尝试新浪源
-[2026-11-23 16:58:54] [数据源] 新浪指数行情 1次尝试均失败: AttributeError: stock_zh_index_daily 已在 1.20.44 更名为 index_zh_daily_sina，请改用 ak.index_zh_daily_sina；参数与返回的列也可能有调整，用 ak.interface_info("in
-[2026-11-23 16:58:54] 新浪指数行情不可用，尝试腾讯源
-[2026-11-23 16:58:54] [数据源] 腾讯指数行情 1次尝试均失败: AttributeError: stock_zh_index_daily_tx 已在 1.20.44 更名为 index_zh_daily_tx，请改用 ak.index_zh_daily_tx；参数与返回的列也可能有调整，用 ak.interface_info("ind
-[2026-11-23 16:58:54] 自由现金流ETF 指数日线缺失，停止生成日频PE估算，避免复权ETF价格冒充指数点位
-[2026-11-23 16:58:54] 自由现金流ETF 日频PE序列不足(样本0)，分位不可用
-[2026-11-23 16:59:09] [数据源] 自由现金流ETF加权估值 1次尝试均失败: ReadTimeout: HTTPSConnectionPool(host='fundf10.eastmoney.com', port=443): Read timed out. (read timeout=15)
-[2026-11-23 16:59:09] 自由现金流ETF: 收盘 1.122 | PE 12.97 分位 1Y None% / 3Y None% / 5Y None% (n=None/None/None) | 官方PE 2829条 | 决策 64分[100%] 状态「正常定投」| 闸门 warn（估值口径陈旧 19 天；数据源降级）
-[2026-11-23 16:59:09] 自由现金流ETF: 价格历史已积累 423 条 -> price_history_159201.csv
-[2026-11-23 16:59:14] [数据源] 东财ETF行情 2次尝试均失败: Push2RateLimitError: 东方财富 push2 行情服务器断开了连接，通常是短时间内请求过多，当前 IP 被临时限流。首次限流一般约 5 分钟后恢复，反复触发后可能需要 40 分钟以上；等待期间不要重复调用东方财富的行情接口，否则会延长限流。
-[2026-11-23 16:59:14] 东财ETF行情不可用，尝试腾讯源
-[2026-11-23 16:59:23] 红利低波ETF: 收盘 1.232 | PE 9.0 分位 1Y 100.0% / 3Y 100.0% / 5Y 100.0% (n=250/750/1250) | 官方PE 3293条 | 决策 60分[100%] 状态「持有观察」| 闸门 warn（数据源降级）
-[2026-11-23 16:59:23] 红利低波ETF: 价格历史已积累 711 条 -> price_history_563020.csv
-[2026-11-23 16:59:23] 红利低波ETF: 指数历史已积累 5074 条 -> index_history_H30269.csv
-[2026-11-23 16:59:23] 组合相关性(近249个交易日日收益): {'沪深300ETF×中证A500ETF': 0.976, '沪深300ETF×国债ETF': -0.122, '沪深300ETF×货币ETF': -0.047, '沪深300ETF×黄金ETF': 0.473, '沪深300ETF×红利ETF': 0.264, '沪深300ETF×银行ETF': -0.179, '沪深300ETF×煤炭ETF': 0.12, '沪深300ETF×自由现金流ETF': 0.508, '沪深300ETF×红利低波ETF': 0.017, '中证A500ETF×国债ETF': -0.101, '中证A500ETF×货币ETF': -0.064, '中证A500ETF×黄金ETF': 0.485, '中证A500ETF×红利ETF': 0.191, '中证A500ETF×银行ETF': -0.297, '中证A500ETF×煤炭ETF': 0.074, '中证A500ETF×自由现金流ETF': 0.466, '中证A500ETF×红利低波ETF': -0.091, '国债ETF×货币ETF': 0.012, '国债ETF×黄金ETF': 0.026, '国债ETF×红利ETF': 0.001, '国债ETF×银行ETF': 0.014, '国债ETF×煤炭ETF': 0.026, '国债ETF×自由现金流ETF': -0.047, '国债ETF×红利低波ETF': 0.047, '货币ETF×黄金ETF': -0.004, '货币ETF×红利ETF': -0.032, '货币ETF×银行ETF': 0.029, '货币ETF×煤炭ETF': 0.007, '货币ETF×自由现金流ETF': -0.04, '货币ETF×红利低波ETF': 0.01, '黄金ETF×红利ETF': 0.355, '黄金ETF×银行ETF': 0.067, '黄金ETF×煤炭ETF': 0.149, '黄金ETF×自由现金流ETF': 0.543, '黄金ETF×红利低波ETF': 0.243, '红利ETF×银行ETF': 0.518, '红利ETF×煤炭ETF': 0.733, '红利ETF×自由现金流ETF': 0.756, '红利ETF×红利低波ETF': 0.752, '银行ETF×煤炭ETF': 0.212, '银行ETF×自由现金流ETF': 0.259, '银行ETF×红利低波ETF': 0.844, '煤炭ETF×自由现金流ETF': 0.531, '煤炭ETF×红利低波ETF': 0.433, '自由现金流ETF×红利低波ETF': 0.561, '_n': 249}
-[2026-11-23 16:59:23] 组合风险引擎: 年化波动 9.76% / MDD -8.077% / 压力情景 6 个
-[2026-11-23 16:59:23] 三层纪律: 维持 / 限制加仓 / 无触发
-[2026-11-23 17:00:10] ETF质量评估: 10 只 / 持仓穿透重合对 9 个
-[2026-11-23 17:00:10] 策略研究: 2 只核心标的六基准+滚动验证完成
-[2026-11-23 17:00:13] V5 分层完成: 评分 10 只 / 风险 低风险 / 决策 10 条（暂停 0）/ 库表 20 / 验收 9/10 通过
-[2026-11-23 17:00:13] 看板已生成: /home/runner/work/etf-monitor-V3/etf-monitor-V3/output/etf_dashboard.html
-[2026-11-24 16:42:43] [数据源] 东财指数行情 2次尝试均失败: AttributeError: index_zh_a_hist 已在 1.20.44 更名为 index_zh_hist_em，请改用 ak.index_zh_hist_em；参数与返回的列也可能有调整，用 ak.interface_info("index_zh_hist
-[2026-11-24 16:42:43] 东财指数行情不可用，尝试新浪源
-[2026-11-24 16:42:43] [数据源] 新浪指数行情 1次尝试均失败: AttributeError: stock_zh_index_daily 已在 1.20.44 更名为 index_zh_daily_sina，请改用 ak.index_zh_daily_sina；参数与返回的列也可能有调整，用 ak.interface_info("in
-[2026-11-24 16:42:43] 新浪指数行情不可用，尝试腾讯源
-[2026-11-24 16:42:43] [数据源] 腾讯指数行情 1次尝试均失败: AttributeError: stock_zh_index_daily_tx 已在 1.20.44 更名为 index_zh_daily_tx，请改用 ak.index_zh_daily_tx；参数与返回的列也可能有调整，用 ak.interface_info("ind
-[2026-11-24 16:42:45] 创业板红利比计算失败（创业板指/中证红利行情缺失）
-[2026-11-24 16:42:45] [数据源] 10Y国债收益率获取失败: AttributeError: bond_zh_us_rate 已在 1.20.41 更名为 bond_zh_us_yield_em，请改用 ak.bond_zh_us_yield_em；参数与返回的列也可能有调整，用 ak.interface_info("bond_zh
-[2026-11-24 16:42:45] [数据源] LPR获取失败: AttributeError: macro_china_lpr 已在 1.20.48 更名为 interest_rate_lpr_em，请改用 ak.interest_rate_lpr_em；参数与返回的列也可能有调整，用 ak.interface_info("inter
-[2026-11-24 16:42:45] [数据源] 两市成交额获取失败: AttributeError: stock_zh_index_daily_tx 已在 1.20.44 更名为 index_zh_daily_tx，请改用 ak.index_zh_daily_tx；参数与返回的列也可能有调整，用 ak.interface_info("ind
-[2026-11-24 16:42:50] [数据源] 东财指数行情 2次尝试均失败: AttributeError: index_zh_a_hist 已在 1.20.44 更名为 index_zh_hist_em，请改用 ak.index_zh_hist_em；参数与返回的列也可能有调整，用 ak.interface_info("index_zh_hist
-[2026-11-24 16:42:50] 东财指数行情不可用，尝试新浪源
-[2026-11-24 16:42:50] [数据源] 新浪指数行情 1次尝试均失败: AttributeError: stock_zh_index_daily 已在 1.20.44 更名为 index_zh_daily_sina，请改用 ak.index_zh_daily_sina；参数与返回的列也可能有调整，用 ak.interface_info("in
-[2026-11-24 16:42:50] 新浪指数行情不可用，尝试腾讯源
-[2026-11-24 16:42:50] [数据源] 腾讯指数行情 1次尝试均失败: AttributeError: stock_zh_index_daily_tx 已在 1.20.44 更名为 index_zh_daily_tx，请改用 ak.index_zh_daily_tx；参数与返回的列也可能有调整，用 ak.interface_info("ind
-[2026-11-24 16:42:50] 沪深300ETF 指数日线缺失，停止生成日频PE估算，避免复权ETF价格冒充指数点位
-[2026-11-24 16:42:50] 沪深300ETF 日频PE序列不足(样本0)，分位不可用
-[2026-11-24 16:42:50] 沪深300ETF: 收盘 4.033 | PE 13.02 分位 1Y None% / 3Y None% / 5Y None% (n=None/None/None) | 官方PE 3826条 | 决策 35分[100%] 状态「暂停新增」| 闸门 warn（数据源降级）
-[2026-11-24 16:42:50] 沪深300ETF: 价格历史已积累 1224 条 -> price_history_510300.csv
-[2026-11-24 16:42:54] [数据源] 东财指数行情 2次尝试均失败: AttributeError: index_zh_a_hist 已在 1.20.44 更名为 index_zh_hist_em，请改用 ak.index_zh_hist_em；参数与返回的列也可能有调整，用 ak.interface_info("index_zh_hist
-[2026-11-24 16:42:54] 东财指数行情不可用，尝试新浪源
-[2026-11-24 16:42:54] [数据源] 新浪指数行情 1次尝试均失败: AttributeError: stock_zh_index_daily 已在 1.20.44 更名为 index_zh_daily_sina，请改用 ak.index_zh_daily_sina；参数与返回的列也可能有调整，用 ak.interface_info("in
-[2026-11-24 16:42:54] 新浪指数行情不可用，尝试腾讯源
-[2026-11-24 16:42:54] [数据源] 腾讯指数行情 1次尝试均失败: AttributeError: stock_zh_index_daily_tx 已在 1.20.44 更名为 index_zh_daily_tx，请改用 ak.index_zh_daily_tx；参数与返回的列也可能有调整，用 ak.interface_info("ind
-[2026-11-24 16:42:54] 中证A500ETF 指数日线缺失，停止生成日频PE估算，避免复权ETF价格冒充指数点位
-[2026-11-24 16:42:54] 中证A500ETF 日频PE序列不足(样本0)，分位不可用
-[2026-11-24 16:42:54] 中证A500ETF: 收盘 1.008 | PE 32.56 分位 1Y None% / 3Y None% / 5Y None% (n=None/None/None) | 官方PE 900条 | 决策 55分[100%] 状态「暂停新增」| 闸门 warn（数据源降级）
-[2026-11-24 16:42:54] 中证A500ETF: 价格历史已积累 491 条 -> price_history_512050.csv
-[2026-11-24 16:43:00] [数据源] 东财指数行情 2次尝试均失败: AttributeError: index_zh_a_hist 已在 1.20.44 更名为 index_zh_hist_em，请改用 ak.index_zh_hist_em；参数与返回的列也可能有调整，用 ak.interface_info("index_zh_hist
-[2026-11-24 16:43:00] 东财指数行情不可用，尝试新浪源
-[2026-11-24 16:43:00] [数据源] 新浪指数行情 1次尝试均失败: AttributeError: stock_zh_index_daily 已在 1.20.44 更名为 index_zh_daily_sina，请改用 ak.index_zh_daily_sina；参数与返回的列也可能有调整，用 ak.interface_info("in
-[2026-11-24 16:43:00] 新浪指数行情不可用，尝试腾讯源
-[2026-11-24 16:43:00] [数据源] 腾讯指数行情 1次尝试均失败: AttributeError: stock_zh_index_daily_tx 已在 1.20.44 更名为 index_zh_daily_tx，请改用 ak.index_zh_daily_tx；参数与返回的列也可能有调整，用 ak.interface_info("ind
-[2026-11-24 16:43:00] 国债ETF 指数日线缺失，停止生成日频PE估算，避免复权ETF价格冒充指数点位
-[2026-11-24 16:43:00] 国债ETF 日频PE序列不足(样本0)，分位不可用
-[2026-11-24 16:43:00] 国债ETF: 收盘 141.438 | PE 20.3 分位 1Y None% / 3Y None% / 5Y None% (n=None/None/None) | 官方PE 3824条 | 决策 80分[100%] 状态「允许分批加仓」| 闸门 warn（数据源降级）
-[2026-11-24 16:43:00] 国债ETF: 价格历史已积累 3321 条 -> price_history_511010.csv
-[2026-11-24 16:43:04] [数据源] 东财指数行情 2次尝试均失败: AttributeError: index_zh_a_hist 已在 1.20.44 更名为 index_zh_hist_em，请改用 ak.index_zh_hist_em；参数与返回的列也可能有调整，用 ak.interface_info("index_zh_hist
-[2026-11-24 16:43:04] 东财指数行情不可用，尝试新浪源
-[2026-11-24 16:43:04] [数据源] 新浪指数行情 1次尝试均失败: AttributeError: stock_zh_index_daily 已在 1.20.44 更名为 index_zh_daily_sina，请改用 ak.index_zh_daily_sina；参数与返回的列也可能有调整，用 ak.interface_info("in
-[2026-11-24 16:43:04] 新浪指数行情不可用，尝试腾讯源
-[2026-11-24 16:43:04] [数据源] 腾讯指数行情 1次尝试均失败: AttributeError: stock_zh_index_daily_tx 已在 1.20.44 更名为 index_zh_daily_tx，请改用 ak.index_zh_daily_tx；参数与返回的列也可能有调整，用 ak.interface_info("ind
-[2026-11-24 16:43:04] 货币ETF 指数日线缺失，停止生成日频PE估算，避免复权ETF价格冒充指数点位
-[2026-11-24 16:43:04] 货币ETF 日频PE序列不足(样本0)，分位不可用
-[2026-11-24 16:43:05] 货币ETF: 收盘 100.993 | PE None 分位 1Y None% / 3Y None% / 5Y None% (n=None/None/None) | 官方PE 0条 | 决策 100分[67%] 状态「持有观察」| 闸门 warn（估值数据不足（官方PE 0 条）；数据源降级）
-[2026-11-24 16:43:05] 货币ETF: 价格历史已积累 3250 条 -> price_history_511880.csv
-[2026-11-24 16:43:08] [数据源] 东财指数行情 2次尝试均失败: AttributeError: index_zh_a_hist 已在 1.20.44 更名为 index_zh_hist_em，请改用 ak.index_zh_hist_em；参数与返回的列也可能有调整，用 ak.interface_info("index_zh_hist
-[2026-11-24 16:43:08] 东财指数行情不可用，尝试新浪源
-[2026-11-24 16:43:08] [数据源] 新浪指数行情 1次尝试均失败: AttributeError: stock_zh_index_daily 已在 1.20.44 更名为 index_zh_daily_sina，请改用 ak.index_zh_daily_sina；参数与返回的列也可能有调整，用 ak.interface_info("in
-[2026-11-24 16:43:08] 新浪指数行情不可用，尝试腾讯源
-[2026-11-24 16:43:08] [数据源] 腾讯指数行情 1次尝试均失败: AttributeError: stock_zh_index_daily_tx 已在 1.20.44 更名为 index_zh_daily_tx，请改用 ak.index_zh_daily_tx；参数与返回的列也可能有调整，用 ak.interface_info("ind
-[2026-11-24 16:43:08] 黄金ETF 指数日线缺失，停止生成日频PE估算，避免复权ETF价格冒充指数点位
-[2026-11-24 16:43:08] 黄金ETF 日频PE序列不足(样本0)，分位不可用
-[2026-11-24 16:43:08] 黄金ETF: 收盘 7.391 | PE None 分位 1Y None% / 3Y None% / 5Y None% (n=None/None/None) | 官方PE 0条 | 决策 38分[67%] 状态「暂停新增」| 闸门 warn（估值数据不足（官方PE 0 条）；数据源降级）
-[2026-11-24 16:43:08] 黄金ETF: 价格历史已积累 3239 条 -> price_history_518880.csv
-[2026-11-24 16:43:13] 红利ETF: 收盘 1.350 | PE 9.27 分位 1Y 99.6% / 3Y 99.9% / 5Y 99.9% (n=250/750/1250) | 官方PE 3824条 | 决策 46分[100%] 状态「持有观察」| 闸门 warn（数据源降级）
-[2026-11-24 16:43:13] 红利ETF: 价格历史已积累 1678 条 -> price_history_515180.csv
-[2026-11-24 16:43:13] 红利ETF: 指数历史已积累 5317 条 -> index_history_000922.csv
-[2026-11-24 16:43:18] 银行ETF: 收盘 1.533 | PE 7.78 分位 1Y 99.6% / 3Y 99.9% / 5Y 99.9% (n=250/750/1250) | 官方PE 2942条 | 决策 60分[100%] 状态「持有观察」| 闸门 warn（数据源降级）
-[2026-11-24 16:43:18] 银行ETF: 价格历史已积累 1332 条 -> price_history_516310.csv
-[2026-11-24 16:43:18] 银行ETF: 指数历史已积累 5317 条 -> index_history_399986.csv
-[2026-11-24 16:43:27] 煤炭ETF: 收盘 1.133 | PE 16.35 分位 1Y 40.6% / 3Y 80.2% / 5Y 88.2% (n=250/750/1250) | 官方PE 3824条 | 决策 34分[100%] 状态「暂停新增」| 闸门 warn（数据源降级）
-[2026-11-24 16:43:27] 煤炭ETF: 价格历史已积累 1634 条 -> price_history_515220.csv
-[2026-11-24 16:43:27] 煤炭ETF: 指数历史已积累 5317 条 -> index_history_000820.csv
-[2026-11-24 16:43:31] [数据源] 东财指数行情 2次尝试均失败: AttributeError: index_zh_a_hist 已在 1.20.44 更名为 index_zh_hist_em，请改用 ak.index_zh_hist_em；参数与返回的列也可能有调整，用 ak.interface_info("index_zh_hist
-[2026-11-24 16:43:31] 东财指数行情不可用，尝试新浪源
-[2026-11-24 16:43:31] [数据源] 新浪指数行情 1次尝试均失败: AttributeError: stock_zh_index_daily 已在 1.20.44 更名为 index_zh_daily_sina，请改用 ak.index_zh_daily_sina；参数与返回的列也可能有调整，用 ak.interface_info("in
-[2026-11-24 16:43:31] 新浪指数行情不可用，尝试腾讯源
-[2026-11-24 16:43:31] [数据源] 腾讯指数行情 1次尝试均失败: AttributeError: stock_zh_index_daily_tx 已在 1.20.44 更名为 index_zh_daily_tx，请改用 ak.index_zh_daily_tx；参数与返回的列也可能有调整，用 ak.interface_info("ind
-[2026-11-24 16:43:31] 自由现金流ETF 指数日线缺失，停止生成日频PE估算，避免复权ETF价格冒充指数点位
-[2026-11-24 16:43:31] 自由现金流ETF 日频PE序列不足(样本0)，分位不可用
-[2026-11-24 16:43:36] 自由现金流ETF: 收盘 1.115 | PE 12.97 分位 1Y None% / 3Y None% / 5Y None% (n=None/None/None) | 官方PE 2829条 | 决策 64分[100%] 状态「正常定投」| 闸门 warn（估值口径陈旧 20 天；数据源降级）
-[2026-11-24 16:43:36] 自由现金流ETF: 价格历史已积累 424 条 -> price_history_159201.csv
-[2026-11-24 16:43:41] 红利低波ETF: 收盘 1.231 | PE 8.85 分位 1Y 99.6% / 3Y 99.9% / 5Y 99.9% (n=250/750/1250) | 官方PE 3294条 | 决策 60分[100%] 状态「持有观察」| 闸门 warn（数据源降级）
-[2026-11-24 16:43:41] 红利低波ETF: 价格历史已积累 712 条 -> price_history_563020.csv
-[2026-11-24 16:43:41] 红利低波ETF: 指数历史已积累 5075 条 -> index_history_H30269.csv
-[2026-11-24 16:43:41] 组合相关性(近250个交易日日收益): {'沪深300ETF×中证A500ETF': 0.975, '沪深300ETF×国债ETF': -0.01, '沪深300ETF×货币ETF': -0.473, '沪深300ETF×黄金ETF': 0.473, '沪深300ETF×红利ETF': 0.269, '沪深300ETF×银行ETF': -0.178, '沪深300ETF×煤炭ETF': 0.123, '沪深300ETF×自由现金流ETF': 0.506, '沪深300ETF×红利低波ETF': 0.014, '中证A500ETF×国债ETF': 0.016, '中证A500ETF×货币ETF': -0.476, '中证A500ETF×黄金ETF': 0.487, '中证A500ETF×红利ETF': 0.197, '中证A500ETF×银行ETF': -0.299, '中证A500ETF×煤炭ETF': 0.077, '中证A500ETF×自由现金流ETF': 0.462, '中证A500ETF×红利低波ETF': -0.1, '国债ETF×货币ETF': 0.116, '国债ETF×黄金ETF': 0.098, '国债ETF×红利ETF': -0.02, '国债ETF×银行ETF': -0.026, '国债ETF×煤炭ETF': -0.039, '国债ETF×自由现金流ETF': -0.025, '国债ETF×红利低波ETF': 0.02, '货币ETF×黄金ETF': -0.165, '货币ETF×红利ETF': -0.101, '货币ETF×银行ETF': 0.178, '货币ETF×煤炭ETF': -0.099, '货币ETF×自由现金流ETF': -0.197, '货币ETF×红利低波ETF': 0.079, '黄金ETF×红利ETF': 0.373, '黄金ETF×银行ETF': 0.064, '黄金ETF×煤炭ETF': 0.148, '黄金ETF×自由现金流ETF': 0.538, '黄金ETF×红利低波ETF': 0.234, '红利ETF×银行ETF': 0.531, '红利ETF×煤炭ETF': 0.777, '红利ETF×自由现金流ETF': 0.798, '红利ETF×红利低波ETF': 0.785, '银行ETF×煤炭ETF': 0.214, '银行ETF×自由现金流ETF': 0.259, '银行ETF×红利低波ETF': 0.856, '煤炭ETF×自由现金流ETF': 0.542, '煤炭ETF×红利低波ETF': 0.442, '自由现金流ETF×红利低波ETF': 0.565, '_n': 250}
-[2026-11-24 16:43:41] 组合风险引擎: 年化波动 9.895% / MDD -7.42% / 压力情景 6 个
-[2026-11-24 16:43:41] 三层纪律: 维持 / 限制加仓 / 无触发
-[2026-11-24 16:43:59] ETF质量评估: 10 只 / 持仓穿透重合对 20 个
-[2026-11-24 16:43:59] 策略研究: 2 只核心标的六基准+滚动验证完成
-[2026-11-24 16:44:01] V5 分层完成: 评分 10 只 / 风险 低风险 / 决策 10 条（暂停 0）/ 库表 20 / 验收 9/10 通过
-[2026-11-24 16:44:01] 看板已生成: /home/runner/work/etf-monitor-V3/etf-monitor-V3/output/etf_dashboard.html
-[2026-11-25 16:47:38] [数据源] 东财指数行情 2次尝试均失败: AttributeError: index_zh_a_hist 已在 1.20.44 更名为 index_zh_hist_em，请改用 ak.index_zh_hist_em；参数与返回的列也可能有调整，用 ak.interface_info("index_zh_hist
-[2026-11-25 16:47:38] 东财指数行情不可用，尝试新浪源
-[2026-11-25 16:47:38] [数据源] 新浪指数行情 1次尝试均失败: AttributeError: stock_zh_index_daily 已在 1.20.44 更名为 index_zh_daily_sina，请改用 ak.index_zh_daily_sina；参数与返回的列也可能有调整，用 ak.interface_info("in
-[2026-11-25 16:47:38] 新浪指数行情不可用，尝试腾讯源
-[2026-11-25 16:47:38] [数据源] 腾讯指数行情 1次尝试均失败: AttributeError: stock_zh_index_daily_tx 已在 1.20.44 更名为 index_zh_daily_tx，请改用 ak.index_zh_daily_tx；参数与返回的列也可能有调整，用 ak.interface_info("ind
-[2026-11-25 16:47:55] 创业板红利比计算失败（创业板指/中证红利行情缺失）
-[2026-11-25 16:47:55] [数据源] 10Y国债收益率获取失败: AttributeError: bond_zh_us_rate 已在 1.20.41 更名为 bond_zh_us_yield_em，请改用 ak.bond_zh_us_yield_em；参数与返回的列也可能有调整，用 ak.interface_info("bond_zh
-[2026-11-25 16:47:55] [数据源] LPR获取失败: AttributeError: macro_china_lpr 已在 1.20.48 更名为 interest_rate_lpr_em，请改用 ak.interest_rate_lpr_em；参数与返回的列也可能有调整，用 ak.interface_info("inter
-[2026-11-25 16:47:55] [数据源] 两市成交额获取失败: AttributeError: stock_zh_index_daily_tx 已在 1.20.44 更名为 index_zh_daily_tx，请改用 ak.index_zh_daily_tx；参数与返回的列也可能有调整，用 ak.interface_info("ind
-[2026-11-25 16:48:00] [数据源] 东财指数行情 2次尝试均失败: AttributeError: index_zh_a_hist 已在 1.20.44 更名为 index_zh_hist_em，请改用 ak.index_zh_hist_em；参数与返回的列也可能有调整，用 ak.interface_info("index_zh_hist
-[2026-11-25 16:48:00] 东财指数行情不可用，尝试新浪源
-[2026-11-25 16:48:00] [数据源] 新浪指数行情 1次尝试均失败: AttributeError: stock_zh_index_daily 已在 1.20.44 更名为 index_zh_daily_sina，请改用 ak.index_zh_daily_sina；参数与返回的列也可能有调整，用 ak.interface_info("in
-[2026-11-25 16:48:00] 新浪指数行情不可用，尝试腾讯源
-[2026-11-25 16:48:00] [数据源] 腾讯指数行情 1次尝试均失败: AttributeError: stock_zh_index_daily_tx 已在 1.20.44 更名为 index_zh_daily_tx，请改用 ak.index_zh_daily_tx；参数与返回的列也可能有调整，用 ak.interface_info("ind
-[2026-11-25 16:48:00] 沪深300ETF 指数日线缺失，停止生成日频PE估算，避免复权ETF价格冒充指数点位
-[2026-11-25 16:48:00] 沪深300ETF 日频PE序列不足(样本0)，分位不可用
-[2026-11-25 16:48:00] 沪深300ETF: 收盘 3.970 | PE 13.06 分位 1Y None% / 3Y None% / 5Y None% (n=None/None/None) | 官方PE 3827条 | 决策 35分[100%] 状态「暂停新增」| 闸门 warn（数据源降级）
-[2026-11-25 16:48:00] 沪深300ETF: 价格历史已积累 1225 条 -> price_history_510300.csv
-[2026-11-25 16:48:03] [数据源] 东财ETF行情 2次尝试均失败: Push2RateLimitError: 东方财富 push2 行情服务器断开了连接，通常是短时间内请求过多，当前 IP 被临时限流。首次限流一般约 5 分钟后恢复，反复触发后可能需要 40 分钟以上；等待期间不要重复调用东方财富的行情接口，否则会延长限流。
-[2026-11-25 16:48:03] 东财ETF行情不可用，尝试腾讯源
-[2026-11-25 16:48:09] [数据源] 东财指数行情 2次尝试均失败: AttributeError: index_zh_a_hist 已在 1.20.44 更名为 index_zh_hist_em，请改用 ak.index_zh_hist_em；参数与返回的列也可能有调整，用 ak.interface_info("index_zh_hist
-[2026-11-25 16:48:09] 东财指数行情不可用，尝试新浪源
-[2026-11-25 16:48:09] [数据源] 新浪指数行情 1次尝试均失败: AttributeError: stock_zh_index_daily 已在 1.20.44 更名为 index_zh_daily_sina，请改用 ak.index_zh_daily_sina；参数与返回的列也可能有调整，用 ak.interface_info("in
-[2026-11-25 16:48:09] 新浪指数行情不可用，尝试腾讯源
-[2026-11-25 16:48:09] [数据源] 腾讯指数行情 1次尝试均失败: AttributeError: stock_zh_index_daily_tx 已在 1.20.44 更名为 index_zh_daily_tx，请改用 ak.index_zh_daily_tx；参数与返回的列也可能有调整，用 ak.interface_info("ind
-[2026-11-25 16:48:09] 中证A500ETF 指数日线缺失，停止生成日频PE估算，避免复权ETF价格冒充指数点位
-[2026-11-25 16:48:09] 中证A500ETF 日频PE序列不足(样本0)，分位不可用
-[2026-11-25 16:48:09] 中证A500ETF: 收盘 1.008 | PE 32.63 分位 1Y None% / 3Y None% / 5Y None% (n=None/None/None) | 官方PE 901条 | 决策 55分[100%] 状态「暂停新增」| 闸门 warn（数据源降级）
-[2026-11-25 16:48:09] 中证A500ETF: 价格历史已积累 491 条 -> price_history_512050.csv
-[2026-11-25 16:48:12] [数据源] 东财ETF行情 2次尝试均失败: Push2RateLimitError: 东方财富 push2 行情服务器断开了连接，通常是短时间内请求过多，当前 IP 被临时限流。首次限流一般约 5 分钟后恢复，反复触发后可能需要 40 分钟以上；等待期间不要重复调用东方财富的行情接口，否则会延长限流。
-[2026-11-25 16:48:12] 东财ETF行情不可用，尝试腾讯源
-[2026-11-25 16:48:20] [数据源] 东财指数行情 2次尝试均失败: AttributeError: index_zh_a_hist 已在 1.20.44 更名为 index_zh_hist_em，请改用 ak.index_zh_hist_em；参数与返回的列也可能有调整，用 ak.interface_info("index_zh_hist
-[2026-11-25 16:48:20] 东财指数行情不可用，尝试新浪源
-[2026-11-25 16:48:20] [数据源] 新浪指数行情 1次尝试均失败: AttributeError: stock_zh_index_daily 已在 1.20.44 更名为 index_zh_daily_sina，请改用 ak.index_zh_daily_sina；参数与返回的列也可能有调整，用 ak.interface_info("in
-[2026-11-25 16:48:20] 新浪指数行情不可用，尝试腾讯源
-[2026-11-25 16:48:20] [数据源] 腾讯指数行情 1次尝试均失败: AttributeError: stock_zh_index_daily_tx 已在 1.20.44 更名为 index_zh_daily_tx，请改用 ak.index_zh_daily_tx；参数与返回的列也可能有调整，用 ak.interface_info("ind
-[2026-11-25 16:48:20] 国债ETF 指数日线缺失，停止生成日频PE估算，避免复权ETF价格冒充指数点位
-[2026-11-25 16:48:20] 国债ETF 日频PE序列不足(样本0)，分位不可用
-[2026-11-25 16:48:20] 国债ETF: 收盘 141.416 | PE 20.29 分位 1Y None% / 3Y None% / 5Y None% (n=None/None/None) | 官方PE 3825条 | 决策 80分[100%] 状态「允许分批加仓」| 闸门 warn（数据源降级）
-[2026-11-25 16:48:20] 国债ETF: 价格历史已积累 3322 条 -> price_history_511010.csv
-[2026-11-25 16:48:23] [数据源] 东财ETF行情 2次尝试均失败: Push2RateLimitError: 东方财富 push2 行情服务器断开了连接，通常是短时间内请求过多，当前 IP 被临时限流。首次限流一般约 5 分钟后恢复，反复触发后可能需要 40 分钟以上；等待期间不要重复调用东方财富的行情接口，否则会延长限流。
-[2026-11-25 16:48:23] 东财ETF行情不可用，尝试腾讯源
-[2026-11-25 16:48:32] [数据源] 东财指数行情 2次尝试均失败: AttributeError: index_zh_a_hist 已在 1.20.44 更名为 index_zh_hist_em，请改用 ak.index_zh_hist_em；参数与返回的列也可能有调整，用 ak.interface_info("index_zh_hist
-[2026-11-25 16:48:32] 东财指数行情不可用，尝试新浪源
-[2026-11-25 16:48:32] [数据源] 新浪指数行情 1次尝试均失败: AttributeError: stock_zh_index_daily 已在 1.20.44 更名为 index_zh_daily_sina，请改用 ak.index_zh_daily_sina；参数与返回的列也可能有调整，用 ak.interface_info("in
-[2026-11-25 16:48:32] 新浪指数行情不可用，尝试腾讯源
-[2026-11-25 16:48:32] [数据源] 腾讯指数行情 1次尝试均失败: AttributeError: stock_zh_index_daily_tx 已在 1.20.44 更名为 index_zh_daily_tx，请改用 ak.index_zh_daily_tx；参数与返回的列也可能有调整，用 ak.interface_info("ind
-[2026-11-25 16:48:32] 货币ETF 指数日线缺失，停止生成日频PE估算，避免复权ETF价格冒充指数点位
-[2026-11-25 16:48:32] 货币ETF 日频PE序列不足(样本0)，分位不可用
-[2026-11-25 16:48:32] 货币ETF: 收盘 100.993 | PE None 分位 1Y None% / 3Y None% / 5Y None% (n=None/None/None) | 官方PE 0条 | 决策 100分[67%] 状态「持有观察」| 闸门 warn（估值数据不足（官方PE 0 条）；数据源降级）
-[2026-11-25 16:48:32] 货币ETF: 价格历史已积累 3250 条 -> price_history_511880.csv
-[2026-11-25 16:48:35] [数据源] 东财ETF行情 2次尝试均失败: Push2RateLimitError: 东方财富 push2 行情服务器断开了连接，通常是短时间内请求过多，当前 IP 被临时限流。首次限流一般约 5 分钟后恢复，反复触发后可能需要 40 分钟以上；等待期间不要重复调用东方财富的行情接口，否则会延长限流。
-[2026-11-25 16:48:35] 东财ETF行情不可用，尝试腾讯源
-[2026-11-25 16:48:43] [数据源] 东财指数行情 2次尝试均失败: AttributeError: index_zh_a_hist 已在 1.20.44 更名为 index_zh_hist_em，请改用 ak.index_zh_hist_em；参数与返回的列也可能有调整，用 ak.interface_info("index_zh_hist
-[2026-11-25 16:48:43] 东财指数行情不可用，尝试新浪源
-[2026-11-25 16:48:43] [数据源] 新浪指数行情 1次尝试均失败: AttributeError: stock_zh_index_daily 已在 1.20.44 更名为 index_zh_daily_sina，请改用 ak.index_zh_daily_sina；参数与返回的列也可能有调整，用 ak.interface_info("in
-[2026-11-25 16:48:43] 新浪指数行情不可用，尝试腾讯源
-[2026-11-25 16:48:43] [数据源] 腾讯指数行情 1次尝试均失败: AttributeError: stock_zh_index_daily_tx 已在 1.20.44 更名为 index_zh_daily_tx，请改用 ak.index_zh_daily_tx；参数与返回的列也可能有调整，用 ak.interface_info("ind
-[2026-11-25 16:48:43] 黄金ETF 指数日线缺失，停止生成日频PE估算，避免复权ETF价格冒充指数点位
-[2026-11-25 16:48:43] 黄金ETF 日频PE序列不足(样本0)，分位不可用
-[2026-11-25 16:48:43] 黄金ETF: 收盘 7.169 | PE None 分位 1Y None% / 3Y None% / 5Y None% (n=None/None/None) | 官方PE 0条 | 决策 25分[67%] 状态「暂停新增」| 闸门 warn（估值数据不足（官方PE 0 条）；数据源降级）
-[2026-11-25 16:48:43] 黄金ETF: 价格历史已积累 3240 条 -> price_history_518880.csv
-[2026-11-25 16:48:46] [数据源] 东财ETF行情 2次尝试均失败: Push2RateLimitError: 东方财富 push2 行情服务器断开了连接，通常是短时间内请求过多，当前 IP 被临时限流。首次限流一般约 5 分钟后恢复，反复触发后可能需要 40 分钟以上；等待期间不要重复调用东方财富的行情接口，否则会延长限流。
-[2026-11-25 16:48:46] 东财ETF行情不可用，尝试腾讯源
-[2026-11-25 16:48:54] 红利ETF: 收盘 1.345 | PE 9.28 分位 1Y 99.6% / 3Y 99.9% / 5Y 99.9% (n=250/750/1250) | 官方PE 3825条 | 决策 46分[100%] 状态「持有观察」| 闸门 warn（数据源降级）
-[2026-11-25 16:48:54] 红利ETF: 价格历史已积累 1679 条 -> price_history_515180.csv
-[2026-11-25 16:48:54] 红利ETF: 指数历史已积累 5318 条 -> index_history_000922.csv
-[2026-11-25 16:48:57] [数据源] 东财ETF行情 2次尝试均失败: Push2RateLimitError: 东方财富 push2 行情服务器断开了连接，通常是短时间内请求过多，当前 IP 被临时限流。首次限流一般约 5 分钟后恢复，反复触发后可能需要 40 分钟以上；等待期间不要重复调用东方财富的行情接口，否则会延长限流。
-[2026-11-25 16:48:57] 东财ETF行情不可用，尝试腾讯源
-[2026-11-25 16:49:07] 银行ETF: 收盘 1.533 | PE 7.83 分位 1Y 99.2% / 3Y 99.7% / 5Y 99.8% (n=250/750/1250) | 官方PE 2943条 | 决策 60分[100%] 状态「持有观察」| 闸门 warn（数据源降级）
-[2026-11-25 16:49:07] 银行ETF: 价格历史已积累 1332 条 -> price_history_516310.csv
-[2026-11-25 16:49:07] 银行ETF: 指数历史已积累 5318 条 -> index_history_399986.csv
-[2026-11-25 16:49:10] [数据源] 东财ETF行情 2次尝试均失败: Push2RateLimitError: 东方财富 push2 行情服务器断开了连接，通常是短时间内请求过多，当前 IP 被临时限流。首次限流一般约 5 分钟后恢复，反复触发后可能需要 40 分钟以上；等待期间不要重复调用东方财富的行情接口，否则会延长限流。
-[2026-11-25 16:49:10] 东财ETF行情不可用，尝试腾讯源
-[2026-11-25 16:49:22] 煤炭ETF: 收盘 1.133 | PE 16.21 分位 1Y 38.2% / 3Y 79.4% / 5Y 87.7% (n=250/750/1250) | 官方PE 3825条 | 决策 34分[100%] 状态「暂停新增」| 闸门 warn（数据源降级）
-[2026-11-25 16:49:22] 煤炭ETF: 价格历史已积累 1634 条 -> price_history_515220.csv
-[2026-11-25 16:49:22] 煤炭ETF: 指数历史已积累 5318 条 -> index_history_000820.csv
-[2026-11-25 16:49:25] [数据源] 东财ETF行情 2次尝试均失败: Push2RateLimitError: 东方财富 push2 行情服务器断开了连接，通常是短时间内请求过多，当前 IP 被临时限流。首次限流一般约 5 分钟后恢复，反复触发后可能需要 40 分钟以上；等待期间不要重复调用东方财富的行情接口，否则会延长限流。
-[2026-11-25 16:49:25] 东财ETF行情不可用，尝试腾讯源
-[2026-11-25 16:49:29] [数据源] 东财指数行情 2次尝试均失败: AttributeError: index_zh_a_hist 已在 1.20.44 更名为 index_zh_hist_em，请改用 ak.index_zh_hist_em；参数与返回的列也可能有调整，用 ak.interface_info("index_zh_hist
-[2026-11-25 16:49:29] 东财指数行情不可用，尝试新浪源
-[2026-11-25 16:49:29] [数据源] 新浪指数行情 1次尝试均失败: AttributeError: stock_zh_index_daily 已在 1.20.44 更名为 index_zh_daily_sina，请改用 ak.index_zh_daily_sina；参数与返回的列也可能有调整，用 ak.interface_info("in
-[2026-11-25 16:49:29] 新浪指数行情不可用，尝试腾讯源
-[2026-11-25 16:49:29] [数据源] 腾讯指数行情 1次尝试均失败: AttributeError: stock_zh_index_daily_tx 已在 1.20.44 更名为 index_zh_daily_tx，请改用 ak.index_zh_daily_tx；参数与返回的列也可能有调整，用 ak.interface_info("ind
-[2026-11-25 16:49:29] 自由现金流ETF 指数日线缺失，停止生成日频PE估算，避免复权ETF价格冒充指数点位
-[2026-11-25 16:49:29] 自由现金流ETF 日频PE序列不足(样本0)，分位不可用
-[2026-11-25 16:49:33] 自由现金流ETF: 收盘 1.112 | PE 12.97 分位 1Y None% / 3Y None% / 5Y None% (n=None/None/None) | 官方PE 2829条 | 决策 63分[100%] 状态「正常定投」| 闸门 warn（估值口径陈旧 21 天；数据源降级）
-[2026-11-25 16:49:33] 自由现金流ETF: 价格历史已积累 425 条 -> price_history_159201.csv
-[2026-11-25 16:49:36] [数据源] 东财ETF行情 2次尝试均失败: Push2RateLimitError: 东方财富 push2 行情服务器断开了连接，通常是短时间内请求过多，当前 IP 被临时限流。首次限流一般约 5 分钟后恢复，反复触发后可能需要 40 分钟以上；等待期间不要重复调用东方财富的行情接口，否则会延长限流。
-[2026-11-25 16:49:36] 东财ETF行情不可用，尝试腾讯源
-[2026-11-25 16:49:44] 红利低波ETF: 收盘 1.231 | PE 8.89 分位 1Y 99.6% / 3Y 99.9% / 5Y 99.9% (n=250/750/1250) | 官方PE 3295条 | 决策 60分[100%] 状态「持有观察」| 闸门 warn（数据源降级）
-[2026-11-25 16:49:44] 红利低波ETF: 价格历史已积累 712 条 -> price_history_563020.csv
-[2026-11-25 16:49:44] 红利低波ETF: 指数历史已积累 5076 条 -> index_history_H30269.csv
-[2026-11-25 16:49:44] 组合相关性(近249个交易日日收益): {'沪深300ETF×中证A500ETF': 0.975, '沪深300ETF×国债ETF': -0.12, '沪深300ETF×货币ETF': -0.047, '沪深300ETF×黄金ETF': 0.471, '沪深300ETF×红利ETF': 0.262, '沪深300ETF×银行ETF': -0.178, '沪深300ETF×煤炭ETF': 0.117, '沪深300ETF×自由现金流ETF': 0.505, '沪深300ETF×红利低波ETF': 0.017, '中证A500ETF×国债ETF': -0.099, '中证A500ETF×货币ETF': -0.064, '中证A500ETF×黄金ETF': 0.485, '中证A500ETF×红利ETF': 0.188, '中证A500ETF×银行ETF': -0.298, '中证A500ETF×煤炭ETF': 0.07, '中证A500ETF×自由现金流ETF': 0.461, '中证A500ETF×红利低波ETF': -0.093, '国债ETF×货币ETF': 0.012, '国债ETF×黄金ETF': 0.028, '国债ETF×红利ETF': 0.001, '国债ETF×银行ETF': 0.014, '国债ETF×煤炭ETF': 0.028, '国债ETF×自由现金流ETF': -0.047, '国债ETF×红利低波ETF': 0.044, '货币ETF×黄金ETF': -0.004, '货币ETF×红利ETF': -0.032, '货币ETF×银行ETF': 0.029, '货币ETF×煤炭ETF': 0.007, '货币ETF×自由现金流ETF': -0.04, '货币ETF×红利低波ETF': 0.01, '黄金ETF×红利ETF': 0.351, '黄金ETF×银行ETF': 0.065, '黄金ETF×煤炭ETF': 0.145, '黄金ETF×自由现金流ETF': 0.537, '黄金ETF×红利低波ETF': 0.24, '红利ETF×银行ETF': 0.516, '红利ETF×煤炭ETF': 0.734, '红利ETF×自由现金流ETF': 0.757, '红利ETF×红利低波ETF': 0.754, '银行ETF×煤炭ETF': 0.213, '银行ETF×自由现金流ETF': 0.26, '银行ETF×红利低波ETF': 0.843, '煤炭ETF×自由现金流ETF': 0.533, '煤炭ETF×红利低波ETF': 0.438, '自由现金流ETF×红利低波ETF': 0.564, '_n': 249}
-[2026-11-25 16:49:44] 组合风险引擎: 年化波动 9.739% / MDD -8.375% / 压力情景 6 个
-[2026-11-25 16:49:44] 三层纪律: 维持 / 限制加仓 / 无触发
-[2026-11-25 16:50:38] ETF质量评估: 10 只 / 持仓穿透重合对 9 个
-[2026-11-25 16:50:38] 策略研究: 2 只核心标的六基准+滚动验证完成
-[2026-11-25 16:50:41] V5 分层完成: 评分 10 只 / 风险 低风险 / 决策 10 条（暂停 0）/ 库表 20 / 验收 9/10 通过
-[2026-11-25 16:50:41] 看板已生成: /home/runner/work/etf-monitor-V3/etf-monitor-V3/output/etf_dashboard.html
-[2026-11-26 16:44:58] [数据源] 东财指数行情 2次尝试均失败: AttributeError: index_zh_a_hist 已在 1.20.44 更名为 index_zh_hist_em，请改用 ak.index_zh_hist_em；参数与返回的列也可能有调整，用 ak.interface_info("index_zh_hist
-[2026-11-26 16:44:58] 东财指数行情不可用，尝试新浪源
-[2026-11-26 16:44:58] [数据源] 新浪指数行情 1次尝试均失败: AttributeError: stock_zh_index_daily 已在 1.20.44 更名为 index_zh_daily_sina，请改用 ak.index_zh_daily_sina；参数与返回的列也可能有调整，用 ak.interface_info("in
-[2026-11-26 16:44:58] 新浪指数行情不可用，尝试腾讯源
-[2026-11-26 16:44:58] [数据源] 腾讯指数行情 1次尝试均失败: AttributeError: stock_zh_index_daily_tx 已在 1.20.44 更名为 index_zh_daily_tx，请改用 ak.index_zh_daily_tx；参数与返回的列也可能有调整，用 ak.interface_info("ind
-[2026-11-26 16:45:03] 创业板红利比计算失败（创业板指/中证红利行情缺失）
-[2026-11-26 16:45:03] [数据源] 10Y国债收益率获取失败: AttributeError: bond_zh_us_rate 已在 1.20.41 更名为 bond_zh_us_yield_em，请改用 ak.bond_zh_us_yield_em；参数与返回的列也可能有调整，用 ak.interface_info("bond_zh
-[2026-11-26 16:45:03] [数据源] LPR获取失败: AttributeError: macro_china_lpr 已在 1.20.48 更名为 interest_rate_lpr_em，请改用 ak.interest_rate_lpr_em；参数与返回的列也可能有调整，用 ak.interface_info("inter
-[2026-11-26 16:45:03] [数据源] 两市成交额获取失败: AttributeError: stock_zh_index_daily_tx 已在 1.20.44 更名为 index_zh_daily_tx，请改用 ak.index_zh_daily_tx；参数与返回的列也可能有调整，用 ak.interface_info("ind
-[2026-11-26 16:45:10] [数据源] 东财指数行情 2次尝试均失败: AttributeError: index_zh_a_hist 已在 1.20.44 更名为 index_zh_hist_em，请改用 ak.index_zh_hist_em；参数与返回的列也可能有调整，用 ak.interface_info("index_zh_hist
-[2026-11-26 16:45:10] 东财指数行情不可用，尝试新浪源
-[2026-11-26 16:45:10] [数据源] 新浪指数行情 1次尝试均失败: AttributeError: stock_zh_index_daily 已在 1.20.44 更名为 index_zh_daily_sina，请改用 ak.index_zh_daily_sina；参数与返回的列也可能有调整，用 ak.interface_info("in
-[2026-11-26 16:45:10] 新浪指数行情不可用，尝试腾讯源
-[2026-11-26 16:45:10] [数据源] 腾讯指数行情 1次尝试均失败: AttributeError: stock_zh_index_daily_tx 已在 1.20.44 更名为 index_zh_daily_tx，请改用 ak.index_zh_daily_tx；参数与返回的列也可能有调整，用 ak.interface_info("ind
-[2026-11-26 16:45:10] 沪深300ETF 指数日线缺失，停止生成日频PE估算，避免复权ETF价格冒充指数点位
-[2026-11-26 16:45:10] 沪深300ETF 日频PE序列不足(样本0)，分位不可用
-[2026-11-26 16:45:10] 沪深300ETF: 收盘 3.959 | PE 12.9 分位 1Y None% / 3Y None% / 5Y None% (n=None/None/None) | 官方PE 3828条 | 决策 35分[100%] 状态「暂停新增」| 闸门 warn（数据源降级）
-[2026-11-26 16:45:10] 沪深300ETF: 价格历史已积累 1226 条 -> price_history_510300.csv
-[2026-11-26 16:45:13] [数据源] 东财ETF行情 2次尝试均失败: Push2RateLimitError: 东方财富 push2 行情服务器断开了连接，通常是短时间内请求过多，当前 IP 被临时限流。首次限流一般约 5 分钟后恢复，反复触发后可能需要 40 分钟以上；等待期间不要重复调用东方财富的行情接口，否则会延长限流。
-[2026-11-26 16:45:13] 东财ETF行情不可用，尝试腾讯源
-[2026-11-26 16:45:20] [数据源] 东财指数行情 2次尝试均失败: AttributeError: index_zh_a_hist 已在 1.20.44 更名为 index_zh_hist_em，请改用 ak.index_zh_hist_em；参数与返回的列也可能有调整，用 ak.interface_info("index_zh_hist
-[2026-11-26 16:45:20] 东财指数行情不可用，尝试新浪源
-[2026-11-26 16:45:20] [数据源] 新浪指数行情 1次尝试均失败: AttributeError: stock_zh_index_daily 已在 1.20.44 更名为 index_zh_daily_sina，请改用 ak.index_zh_daily_sina；参数与返回的列也可能有调整，用 ak.interface_info("in
-[2026-11-26 16:45:20] 新浪指数行情不可用，尝试腾讯源
-[2026-11-26 16:45:20] [数据源] 腾讯指数行情 1次尝试均失败: AttributeError: stock_zh_index_daily_tx 已在 1.20.44 更名为 index_zh_daily_tx，请改用 ak.index_zh_daily_tx；参数与返回的列也可能有调整，用 ak.interface_info("ind
-[2026-11-26 16:45:20] 中证A500ETF 指数日线缺失，停止生成日频PE估算，避免复权ETF价格冒充指数点位
-[2026-11-26 16:45:20] 中证A500ETF 日频PE序列不足(样本0)，分位不可用
-[2026-11-26 16:45:20] 中证A500ETF: 收盘 0.986 | PE 31.25 分位 1Y None% / 3Y None% / 5Y None% (n=None/None/None) | 官方PE 902条 | 决策 55分[100%] 状态「暂停新增」| 闸门 warn（数据源降级）
-[2026-11-26 16:45:20] 中证A500ETF: 价格历史已积累 492 条 -> price_history_512050.csv
-[2026-11-26 16:45:24] [数据源] 东财ETF行情 2次尝试均失败: Push2RateLimitError: 东方财富 push2 行情服务器断开了连接，通常是短时间内请求过多，当前 IP 被临时限流。首次限流一般约 5 分钟后恢复，反复触发后可能需要 40 分钟以上；等待期间不要重复调用东方财富的行情接口，否则会延长限流。
-[2026-11-26 16:45:24] 东财ETF行情不可用，尝试腾讯源
-[2026-11-26 16:45:35] [数据源] 东财指数行情 2次尝试均失败: AttributeError: index_zh_a_hist 已在 1.20.44 更名为 index_zh_hist_em，请改用 ak.index_zh_hist_em；参数与返回的列也可能有调整，用 ak.interface_info("index_zh_hist
-[2026-11-26 16:45:35] 东财指数行情不可用，尝试新浪源
-[2026-11-26 16:45:35] [数据源] 新浪指数行情 1次尝试均失败: AttributeError: stock_zh_index_daily 已在 1.20.44 更名为 index_zh_daily_sina，请改用 ak.index_zh_daily_sina；参数与返回的列也可能有调整，用 ak.interface_info("in
-[2026-11-26 16:45:35] 新浪指数行情不可用，尝试腾讯源
-[2026-11-26 16:45:35] [数据源] 腾讯指数行情 1次尝试均失败: AttributeError: stock_zh_index_daily_tx 已在 1.20.44 更名为 index_zh_daily_tx，请改用 ak.index_zh_daily_tx；参数与返回的列也可能有调整，用 ak.interface_info("ind
-[2026-11-26 16:45:35] 国债ETF 指数日线缺失，停止生成日频PE估算，避免复权ETF价格冒充指数点位
-[2026-11-26 16:45:35] 国债ETF 日频PE序列不足(样本0)，分位不可用
-[2026-11-26 16:45:36] 国债ETF: 收盘 141.386 | PE 19.62 分位 1Y None% / 3Y None% / 5Y None% (n=None/None/None) | 官方PE 3826条 | 决策 80分[100%] 状态「允许分批加仓」| 闸门 warn（数据源降级）
-[2026-11-26 16:45:36] 国债ETF: 价格历史已积累 3323 条 -> price_history_511010.csv
-[2026-11-26 16:45:39] [数据源] 东财ETF行情 2次尝试均失败: Push2RateLimitError: 东方财富 push2 行情服务器断开了连接，通常是短时间内请求过多，当前 IP 被临时限流。首次限流一般约 5 分钟后恢复，反复触发后可能需要 40 分钟以上；等待期间不要重复调用东方财富的行情接口，否则会延长限流。
-[2026-11-26 16:45:39] 东财ETF行情不可用，尝试腾讯源
-[2026-11-26 16:45:49] [数据源] 东财指数行情 2次尝试均失败: AttributeError: index_zh_a_hist 已在 1.20.44 更名为 index_zh_hist_em，请改用 ak.index_zh_hist_em；参数与返回的列也可能有调整，用 ak.interface_info("index_zh_hist
-[2026-11-26 16:45:49] 东财指数行情不可用，尝试新浪源
-[2026-11-26 16:45:49] [数据源] 新浪指数行情 1次尝试均失败: AttributeError: stock_zh_index_daily 已在 1.20.44 更名为 index_zh_daily_sina，请改用 ak.index_zh_daily_sina；参数与返回的列也可能有调整，用 ak.interface_info("in
-[2026-11-26 16:45:49] 新浪指数行情不可用，尝试腾讯源
-[2026-11-26 16:45:49] [数据源] 腾讯指数行情 1次尝试均失败: AttributeError: stock_zh_index_daily_tx 已在 1.20.44 更名为 index_zh_daily_tx，请改用 ak.index_zh_daily_tx；参数与返回的列也可能有调整，用 ak.interface_info("ind
-[2026-11-26 16:45:49] 货币ETF 指数日线缺失，停止生成日频PE估算，避免复权ETF价格冒充指数点位
-[2026-11-26 16:45:49] 货币ETF 日频PE序列不足(样本0)，分位不可用
-[2026-11-26 16:45:50] 货币ETF: 收盘 101.002 | PE None 分位 1Y None% / 3Y None% / 5Y None% (n=None/None/None) | 官方PE 0条 | 决策 100分[67%] 状态「持有观察」| 闸门 warn（估值数据不足（官方PE 0 条）；数据源降级）
-[2026-11-26 16:45:50] 货币ETF: 价格历史已积累 3252 条 -> price_history_511880.csv
-[2026-11-26 16:45:53] [数据源] 东财ETF行情 2次尝试均失败: Push2RateLimitError: 东方财富 push2 行情服务器断开了连接，通常是短时间内请求过多，当前 IP 被临时限流。首次限流一般约 5 分钟后恢复，反复触发后可能需要 40 分钟以上；等待期间不要重复调用东方财富的行情接口，否则会延长限流。
-[2026-11-26 16:45:53] 东财ETF行情不可用，尝试腾讯源
-[2026-11-26 16:46:02] [数据源] 东财指数行情 2次尝试均失败: AttributeError: index_zh_a_hist 已在 1.20.44 更名为 index_zh_hist_em，请改用 ak.index_zh_hist_em；参数与返回的列也可能有调整，用 ak.interface_info("index_zh_hist
-[2026-11-26 16:46:02] 东财指数行情不可用，尝试新浪源
-[2026-11-26 16:46:02] [数据源] 新浪指数行情 1次尝试均失败: AttributeError: stock_zh_index_daily 已在 1.20.44 更名为 index_zh_daily_sina，请改用 ak.index_zh_daily_sina；参数与返回的列也可能有调整，用 ak.interface_info("in
-[2026-11-26 16:46:02] 新浪指数行情不可用，尝试腾讯源
-[2026-11-26 16:46:02] [数据源] 腾讯指数行情 1次尝试均失败: AttributeError: stock_zh_index_daily_tx 已在 1.20.44 更名为 index_zh_daily_tx，请改用 ak.index_zh_daily_tx；参数与返回的列也可能有调整，用 ak.interface_info("ind
-[2026-11-26 16:46:02] 黄金ETF 指数日线缺失，停止生成日频PE估算，避免复权ETF价格冒充指数点位
-[2026-11-26 16:46:02] 黄金ETF 日频PE序列不足(样本0)，分位不可用
-[2026-11-26 16:46:02] 黄金ETF: 收盘 7.169 | PE None 分位 1Y None% / 3Y None% / 5Y None% (n=None/None/None) | 官方PE 0条 | 决策 25分[67%] 状态「暂停新增」| 闸门 warn（估值数据不足（官方PE 0 条）；数据源降级）
-[2026-11-26 16:46:02] 黄金ETF: 价格历史已积累 3240 条 -> price_history_518880.csv
-[2026-11-26 16:46:06] [数据源] 东财ETF行情 2次尝试均失败: Push2RateLimitError: 东方财富 push2 行情服务器断开了连接，通常是短时间内请求过多，当前 IP 被临时限流。首次限流一般约 5 分钟后恢复，反复触发后可能需要 40 分钟以上；等待期间不要重复调用东方财富的行情接口，否则会延长限流。
-[2026-11-26 16:46:06] 东财ETF行情不可用，尝试腾讯源
-[2026-11-26 16:46:15] 红利ETF: 收盘 1.357 | PE 9.29 分位 1Y 99.6% / 3Y 99.9% / 5Y 99.9% (n=250/750/1250) | 官方PE 3826条 | 决策 45分[100%] 状态「持有观察」| 闸门 warn（数据源降级）
-[2026-11-26 16:46:15] 红利ETF: 价格历史已积累 1680 条 -> price_history_515180.csv
-[2026-11-26 16:46:15] 红利ETF: 指数历史已积累 5319 条 -> index_history_000922.csv
-[2026-11-26 16:46:18] [数据源] 东财ETF行情 2次尝试均失败: Push2RateLimitError: 东方财富 push2 行情服务器断开了连接，通常是短时间内请求过多，当前 IP 被临时限流。首次限流一般约 5 分钟后恢复，反复触发后可能需要 40 分钟以上；等待期间不要重复调用东方财富的行情接口，否则会延长限流。
-[2026-11-26 16:46:18] 东财ETF行情不可用，尝试腾讯源
-[2026-11-26 16:46:29] 银行ETF: 收盘 1.538 | PE 7.84 分位 1Y 98.8% / 3Y 99.6% / 5Y 99.8% (n=250/750/1250) | 官方PE 2944条 | 决策 60分[100%] 状态「持有观察」| 闸门 warn（数据源降级）
-[2026-11-26 16:46:29] 银行ETF: 价格历史已积累 1334 条 -> price_history_516310.csv
-[2026-11-26 16:46:29] 银行ETF: 指数历史已积累 5319 条 -> index_history_399986.csv
-[2026-11-26 16:46:32] [数据源] 东财ETF行情 2次尝试均失败: Push2RateLimitError: 东方财富 push2 行情服务器断开了连接，通常是短时间内请求过多，当前 IP 被临时限流。首次限流一般约 5 分钟后恢复，反复触发后可能需要 40 分钟以上；等待期间不要重复调用东方财富的行情接口，否则会延长限流。
-[2026-11-26 16:46:32] 东财ETF行情不可用，尝试腾讯源
-[2026-11-26 16:46:49] 煤炭ETF: 收盘 1.129 | PE 16.29 分位 1Y 39.8% / 3Y 80.0% / 5Y 88.0% (n=250/750/1250) | 官方PE 3826条 | 决策 34分[100%] 状态「暂停新增」| 闸门 warn（数据源降级）
-[2026-11-26 16:46:49] 煤炭ETF: 价格历史已积累 1635 条 -> price_history_515220.csv
-[2026-11-26 16:46:49] 煤炭ETF: 指数历史已积累 5319 条 -> index_history_000820.csv
-[2026-11-26 16:46:52] [数据源] 东财ETF行情 2次尝试均失败: Push2RateLimitError: 东方财富 push2 行情服务器断开了连接，通常是短时间内请求过多，当前 IP 被临时限流。首次限流一般约 5 分钟后恢复，反复触发后可能需要 40 分钟以上；等待期间不要重复调用东方财富的行情接口，否则会延长限流。
-[2026-11-26 16:46:52] 东财ETF行情不可用，尝试腾讯源
-[2026-11-26 16:46:56] [数据源] 东财指数行情 2次尝试均失败: AttributeError: index_zh_a_hist 已在 1.20.44 更名为 index_zh_hist_em，请改用 ak.index_zh_hist_em；参数与返回的列也可能有调整，用 ak.interface_info("index_zh_hist
-[2026-11-26 16:46:56] 东财指数行情不可用，尝试新浪源
-[2026-11-26 16:46:56] [数据源] 新浪指数行情 1次尝试均失败: AttributeError: stock_zh_index_daily 已在 1.20.44 更名为 index_zh_daily_sina，请改用 ak.index_zh_daily_sina；参数与返回的列也可能有调整，用 ak.interface_info("in
-[2026-11-26 16:46:56] 新浪指数行情不可用，尝试腾讯源
-[2026-11-26 16:46:56] [数据源] 腾讯指数行情 1次尝试均失败: AttributeError: stock_zh_index_daily_tx 已在 1.20.44 更名为 index_zh_daily_tx，请改用 ak.index_zh_daily_tx；参数与返回的列也可能有调整，用 ak.interface_info("ind
-[2026-11-26 16:46:56] 自由现金流ETF 指数日线缺失，停止生成日频PE估算，避免复权ETF价格冒充指数点位
-[2026-11-26 16:46:56] 自由现金流ETF 日频PE序列不足(样本0)，分位不可用
-[2026-11-26 16:47:12] [数据源] 自由现金流ETF加权估值 1次尝试均失败: ReadTimeout: HTTPSConnectionPool(host='fundf10.eastmoney.com', port=443): Read timed out. (read timeout=15)
-[2026-11-26 16:47:12] 自由现金流ETF: 收盘 1.112 | PE 12.97 分位 1Y None% / 3Y None% / 5Y None% (n=None/None/None) | 官方PE 2829条 | 决策 63分[100%] 状态「正常定投」| 闸门 warn（估值口径陈旧 22 天；数据源降级）
-[2026-11-26 16:47:12] 自由现金流ETF: 价格历史已积累 425 条 -> price_history_159201.csv
-[2026-11-26 16:47:16] [数据源] 东财ETF行情 2次尝试均失败: Push2RateLimitError: 东方财富 push2 行情服务器断开了连接，通常是短时间内请求过多，当前 IP 被临时限流。首次限流一般约 5 分钟后恢复，反复触发后可能需要 40 分钟以上；等待期间不要重复调用东方财富的行情接口，否则会延长限流。
-[2026-11-26 16:47:16] 东财ETF行情不可用，尝试腾讯源
-[2026-11-26 16:47:24] 红利低波ETF: 收盘 1.235 | PE 8.89 分位 1Y 99.2% / 3Y 99.7% / 5Y 99.8% (n=250/750/1250) | 官方PE 3296条 | 决策 60分[100%] 状态「持有观察」| 闸门 warn（数据源降级）
-[2026-11-26 16:47:24] 红利低波ETF: 价格历史已积累 714 条 -> price_history_563020.csv
-[2026-11-26 16:47:24] 红利低波ETF: 指数历史已积累 5077 条 -> index_history_H30269.csv
 [2026-11-26 16:47:24] 组合相关性(近249个交易日日收益): {'沪深300ETF×中证A500ETF': 0.975, '沪深300ETF×国债ETF': -0.119, '沪深300ETF×货币ETF': -0.047, '沪深300ETF×黄金ETF': 0.476, '沪深300ETF×红利ETF': 0.261, '沪深300ETF×银行ETF': -0.176, '沪深300ETF×煤炭ETF': 0.115, '沪深300ETF×自由现金流ETF': 0.502, '沪深300ETF×红利低波ETF': 0.016, '中证A500ETF×国债ETF': -0.098, '中证A500ETF×货币ETF': -0.065, '中证A500ETF×黄金ETF': 0.49, '中证A500ETF×红利ETF': 0.187, '中证A500ETF×银行ETF': -0.295, '中证A500ETF×煤炭ETF': 0.069, '中证A500ETF×自由现金流ETF': 0.458, '中证A500ETF×红利低波ETF': -0.094, '国债ETF×货币ETF': 0.012, '国债ETF×黄金ETF': 0.029, '国债ETF×红利ETF': 0.001, '国债ETF×银行ETF': 0.014, '国债ETF×煤炭ETF': 0.027, '国债ETF×自由现金流ETF': -0.047, '国债ETF×红利低波ETF': 0.044, '货币ETF×黄金ETF': -0.004, '货币ETF×红利ETF': -0.032, '货币ETF×银行ETF': 0.029, '货币ETF×煤炭ETF': 0.007, '货币ETF×自由现金流ETF': -0.04, '货币ETF×红利低波ETF': 0.01, '黄金ETF×红利ETF': 0.351, '黄金ETF×银行ETF': 0.066, '黄金ETF×煤炭ETF': 0.145, '黄金ETF×自由现金流ETF': 0.535, '黄金ETF×红利低波ETF': 0.239, '红利ETF×银行ETF': 0.517, '红利ETF×煤炭ETF': 0.734, '红利ETF×自由现金流ETF': 0.757, '红利ETF×红利低波ETF': 0.754, '银行ETF×煤炭ETF': 0.214, '银行ETF×自由现金流ETF': 0.261, '银行ETF×红利低波ETF': 0.844, '煤炭ETF×自由现金流ETF': 0.532, '煤炭ETF×红利低波ETF': 0.438, '自由现金流ETF×红利低波ETF': 0.564, '_n': 249}
 [2026-11-26 16:47:24] 组合风险引擎: 年化波动 9.748% / MDD -9.11% / 压力情景 6 个
 [2026-11-26 16:47:24] 三层纪律: 维持 / 限制加仓 / 无触发
@@ -1606,3 +1198,103 @@
 [2026-12-16 11:08:48] 策略研究: 2 只核心标的六基准+滚动验证完成
 [2026-12-16 11:08:53] V5 分层完成: 评分 10 只 / 风险 低风险 / 决策 10 条（暂停 0）/ 库表 20 / 验收 9/10 通过
 [2026-12-16 11:08:53] 看板已生成: /home/runner/work/etf-monitor-V3/etf-monitor-V3/output/etf_dashboard.html
+[2026-12-17 02:15:16] [数据源] 东财指数行情 2次尝试均失败: AttributeError: index_zh_a_hist 已在 1.20.44 更名为 index_zh_hist_em，请改用 ak.index_zh_hist_em；参数与返回的列也可能有调整，用 ak.interface_info("index_zh_hist
+[2026-12-17 02:15:16] 东财指数行情不可用，尝试新浪源
+[2026-12-17 02:15:16] [数据源] 新浪指数行情 1次尝试均失败: AttributeError: stock_zh_index_daily 已在 1.20.44 更名为 index_zh_daily_sina，请改用 ak.index_zh_daily_sina；参数与返回的列也可能有调整，用 ak.interface_info("in
+[2026-12-17 02:15:16] 新浪指数行情不可用，尝试腾讯源
+[2026-12-17 02:15:16] [数据源] 腾讯指数行情 1次尝试均失败: AttributeError: stock_zh_index_daily_tx 已在 1.20.44 更名为 index_zh_daily_tx，请改用 ak.index_zh_daily_tx；参数与返回的列也可能有调整，用 ak.interface_info("ind
+[2026-12-17 02:15:19] 创业板红利比计算失败（创业板指/中证红利行情缺失）
+[2026-12-17 02:15:19] [数据源] 10Y国债收益率获取失败: AttributeError: bond_zh_us_rate 已在 1.20.41 更名为 bond_zh_us_yield_em，请改用 ak.bond_zh_us_yield_em；参数与返回的列也可能有调整，用 ak.interface_info("bond_zh
+[2026-12-17 02:15:19] [数据源] LPR获取失败: AttributeError: macro_china_lpr 已在 1.20.48 更名为 interest_rate_lpr_em，请改用 ak.interest_rate_lpr_em；参数与返回的列也可能有调整，用 ak.interface_info("inter
+[2026-12-17 02:15:19] [数据源] 两市成交额获取失败: AttributeError: stock_zh_index_daily_tx 已在 1.20.44 更名为 index_zh_daily_tx，请改用 ak.index_zh_daily_tx；参数与返回的列也可能有调整，用 ak.interface_info("ind
+[2026-12-17 02:15:24] [数据源] 东财指数行情 2次尝试均失败: AttributeError: index_zh_a_hist 已在 1.20.44 更名为 index_zh_hist_em，请改用 ak.index_zh_hist_em；参数与返回的列也可能有调整，用 ak.interface_info("index_zh_hist
+[2026-12-17 02:15:24] 东财指数行情不可用，尝试新浪源
+[2026-12-17 02:15:24] [数据源] 新浪指数行情 1次尝试均失败: AttributeError: stock_zh_index_daily 已在 1.20.44 更名为 index_zh_daily_sina，请改用 ak.index_zh_daily_sina；参数与返回的列也可能有调整，用 ak.interface_info("in
+[2026-12-17 02:15:24] 新浪指数行情不可用，尝试腾讯源
+[2026-12-17 02:15:24] [数据源] 腾讯指数行情 1次尝试均失败: AttributeError: stock_zh_index_daily_tx 已在 1.20.44 更名为 index_zh_daily_tx，请改用 ak.index_zh_daily_tx；参数与返回的列也可能有调整，用 ak.interface_info("ind
+[2026-12-17 02:15:24] 沪深300ETF 指数日线缺失，停止生成日频PE估算，避免复权ETF价格冒充指数点位
+[2026-12-17 02:15:24] 沪深300ETF 日频PE序列不足(样本0)，分位不可用
+[2026-12-17 02:15:24] 沪深300ETF: 收盘 4.071 | PE 13.16 分位 1Y None% / 3Y None% / 5Y None% (n=None/None/None) | 官方PE 3843条 | 决策 43分[100%] 状态「暂停新增」| 闸门 warn（数据源降级）
+[2026-12-17 02:15:24] 沪深300ETF: 价格历史已积累 1240 条 -> price_history_510300.csv
+[2026-12-17 02:15:27] [数据源] 东财ETF行情 2次尝试均失败: Push2RateLimitError: 东方财富 push2 行情服务器断开了连接，通常是短时间内请求过多，当前 IP 被临时限流。首次限流一般约 5 分钟后恢复，反复触发后可能需要 40 分钟以上；等待期间不要重复调用东方财富的行情接口，否则会延长限流。
+[2026-12-17 02:15:27] 东财ETF行情不可用，尝试腾讯源
+[2026-12-17 02:15:33] [数据源] 东财指数行情 2次尝试均失败: AttributeError: index_zh_a_hist 已在 1.20.44 更名为 index_zh_hist_em，请改用 ak.index_zh_hist_em；参数与返回的列也可能有调整，用 ak.interface_info("index_zh_hist
+[2026-12-17 02:15:33] 东财指数行情不可用，尝试新浪源
+[2026-12-17 02:15:33] [数据源] 新浪指数行情 1次尝试均失败: AttributeError: stock_zh_index_daily 已在 1.20.44 更名为 index_zh_daily_sina，请改用 ak.index_zh_daily_sina；参数与返回的列也可能有调整，用 ak.interface_info("in
+[2026-12-17 02:15:33] 新浪指数行情不可用，尝试腾讯源
+[2026-12-17 02:15:33] [数据源] 腾讯指数行情 1次尝试均失败: AttributeError: stock_zh_index_daily_tx 已在 1.20.44 更名为 index_zh_daily_tx，请改用 ak.index_zh_daily_tx；参数与返回的列也可能有调整，用 ak.interface_info("ind
+[2026-12-17 02:15:33] 中证A500ETF 指数日线缺失，停止生成日频PE估算，避免复权ETF价格冒充指数点位
+[2026-12-17 02:15:33] 中证A500ETF 日频PE序列不足(样本0)，分位不可用
+[2026-12-17 02:15:33] 中证A500ETF: 收盘 1.032 | PE 33.83 分位 1Y None% / 3Y None% / 5Y None% (n=None/None/None) | 官方PE 917条 | 决策 43分[100%] 状态「暂停新增」| 闸门 warn（数据源降级）
+[2026-12-17 02:15:33] 中证A500ETF: 价格历史已积累 507 条 -> price_history_512050.csv
+[2026-12-17 02:15:37] [数据源] 东财ETF行情 2次尝试均失败: Push2RateLimitError: 东方财富 push2 行情服务器断开了连接，通常是短时间内请求过多，当前 IP 被临时限流。首次限流一般约 5 分钟后恢复，反复触发后可能需要 40 分钟以上；等待期间不要重复调用东方财富的行情接口，否则会延长限流。
+[2026-12-17 02:15:37] 东财ETF行情不可用，尝试腾讯源
+[2026-12-17 02:15:46] [数据源] 东财指数行情 2次尝试均失败: AttributeError: index_zh_a_hist 已在 1.20.44 更名为 index_zh_hist_em，请改用 ak.index_zh_hist_em；参数与返回的列也可能有调整，用 ak.interface_info("index_zh_hist
+[2026-12-17 02:15:46] 东财指数行情不可用，尝试新浪源
+[2026-12-17 02:15:46] [数据源] 新浪指数行情 1次尝试均失败: AttributeError: stock_zh_index_daily 已在 1.20.44 更名为 index_zh_daily_sina，请改用 ak.index_zh_daily_sina；参数与返回的列也可能有调整，用 ak.interface_info("in
+[2026-12-17 02:15:46] 新浪指数行情不可用，尝试腾讯源
+[2026-12-17 02:15:46] [数据源] 腾讯指数行情 1次尝试均失败: AttributeError: stock_zh_index_daily_tx 已在 1.20.44 更名为 index_zh_daily_tx，请改用 ak.index_zh_daily_tx；参数与返回的列也可能有调整，用 ak.interface_info("ind
+[2026-12-17 02:15:46] 国债ETF 指数日线缺失，停止生成日频PE估算，避免复权ETF价格冒充指数点位
+[2026-12-17 02:15:46] 国债ETF 日频PE序列不足(样本0)，分位不可用
+[2026-12-17 02:15:47] 国债ETF: 收盘 142.081 | PE 20.73 分位 1Y None% / 3Y None% / 5Y None% (n=None/None/None) | 官方PE 3841条 | 决策 80分[100%] 状态「允许分批加仓」| 闸门 warn（数据源降级）
+[2026-12-17 02:15:47] 国债ETF: 价格历史已积累 3337 条 -> price_history_511010.csv
+[2026-12-17 02:15:50] [数据源] 东财ETF行情 2次尝试均失败: Push2RateLimitError: 东方财富 push2 行情服务器断开了连接，通常是短时间内请求过多，当前 IP 被临时限流。首次限流一般约 5 分钟后恢复，反复触发后可能需要 40 分钟以上；等待期间不要重复调用东方财富的行情接口，否则会延长限流。
+[2026-12-17 02:15:50] 东财ETF行情不可用，尝试腾讯源
+[2026-12-17 02:15:59] [数据源] 东财指数行情 2次尝试均失败: AttributeError: index_zh_a_hist 已在 1.20.44 更名为 index_zh_hist_em，请改用 ak.index_zh_hist_em；参数与返回的列也可能有调整，用 ak.interface_info("index_zh_hist
+[2026-12-17 02:15:59] 东财指数行情不可用，尝试新浪源
+[2026-12-17 02:15:59] [数据源] 新浪指数行情 1次尝试均失败: AttributeError: stock_zh_index_daily 已在 1.20.44 更名为 index_zh_daily_sina，请改用 ak.index_zh_daily_sina；参数与返回的列也可能有调整，用 ak.interface_info("in
+[2026-12-17 02:15:59] 新浪指数行情不可用，尝试腾讯源
+[2026-12-17 02:15:59] [数据源] 腾讯指数行情 1次尝试均失败: AttributeError: stock_zh_index_daily_tx 已在 1.20.44 更名为 index_zh_daily_tx，请改用 ak.index_zh_daily_tx；参数与返回的列也可能有调整，用 ak.interface_info("ind
+[2026-12-17 02:15:59] 货币ETF 指数日线缺失，停止生成日频PE估算，避免复权ETF价格冒充指数点位
+[2026-12-17 02:15:59] 货币ETF 日频PE序列不足(样本0)，分位不可用
+[2026-12-17 02:16:00] 货币ETF: 收盘 101.057 | PE None 分位 1Y None% / 3Y None% / 5Y None% (n=None/None/None) | 官方PE 0条 | 决策 100分[67%] 状态「持有观察」| 闸门 warn（估值数据不足（官方PE 0 条）；数据源降级）
+[2026-12-17 02:16:00] 货币ETF: 价格历史已积累 3266 条 -> price_history_511880.csv
+[2026-12-17 02:16:03] [数据源] 东财ETF行情 2次尝试均失败: Push2RateLimitError: 东方财富 push2 行情服务器断开了连接，通常是短时间内请求过多，当前 IP 被临时限流。首次限流一般约 5 分钟后恢复，反复触发后可能需要 40 分钟以上；等待期间不要重复调用东方财富的行情接口，否则会延长限流。
+[2026-12-17 02:16:03] 东财ETF行情不可用，尝试腾讯源
+[2026-12-17 02:16:13] [数据源] 东财指数行情 2次尝试均失败: AttributeError: index_zh_a_hist 已在 1.20.44 更名为 index_zh_hist_em，请改用 ak.index_zh_hist_em；参数与返回的列也可能有调整，用 ak.interface_info("index_zh_hist
+[2026-12-17 02:16:13] 东财指数行情不可用，尝试新浪源
+[2026-12-17 02:16:13] [数据源] 新浪指数行情 1次尝试均失败: AttributeError: stock_zh_index_daily 已在 1.20.44 更名为 index_zh_daily_sina，请改用 ak.index_zh_daily_sina；参数与返回的列也可能有调整，用 ak.interface_info("in
+[2026-12-17 02:16:13] 新浪指数行情不可用，尝试腾讯源
+[2026-12-17 02:16:13] [数据源] 腾讯指数行情 1次尝试均失败: AttributeError: stock_zh_index_daily_tx 已在 1.20.44 更名为 index_zh_daily_tx，请改用 ak.index_zh_daily_tx；参数与返回的列也可能有调整，用 ak.interface_info("ind
+[2026-12-17 02:16:13] 黄金ETF 指数日线缺失，停止生成日频PE估算，避免复权ETF价格冒充指数点位
+[2026-12-17 02:16:13] 黄金ETF 日频PE序列不足(样本0)，分位不可用
+[2026-12-17 02:16:13] 黄金ETF: 收盘 7.546 | PE None 分位 1Y None% / 3Y None% / 5Y None% (n=None/None/None) | 官方PE 0条 | 决策 38分[67%] 状态「暂停新增」| 闸门 warn（估值数据不足（官方PE 0 条）；数据源降级）
+[2026-12-17 02:16:13] 黄金ETF: 价格历史已积累 3255 条 -> price_history_518880.csv
+[2026-12-17 02:16:16] [数据源] 东财ETF行情 2次尝试均失败: Push2RateLimitError: 东方财富 push2 行情服务器断开了连接，通常是短时间内请求过多，当前 IP 被临时限流。首次限流一般约 5 分钟后恢复，反复触发后可能需要 40 分钟以上；等待期间不要重复调用东方财富的行情接口，否则会延长限流。
+[2026-12-17 02:16:16] 东财ETF行情不可用，尝试腾讯源
+[2026-12-17 02:16:24] 红利ETF: 收盘 1.385 | PE 8.92 分位 1Y 85.1% / 3Y 93.7% / 5Y 96.2% (n=250/750/1250) | 官方PE 3841条 | 决策 31分[100%] 状态「暂停新增」| 闸门 warn（数据源降级）
+[2026-12-17 02:16:24] 红利ETF: 价格历史已积累 1694 条 -> price_history_515180.csv
+[2026-12-17 02:16:24] 红利ETF: 指数历史已积累 5334 条 -> index_history_000922.csv
+[2026-12-17 02:16:28] [数据源] 东财ETF行情 2次尝试均失败: Push2RateLimitError: 东方财富 push2 行情服务器断开了连接，通常是短时间内请求过多，当前 IP 被临时限流。首次限流一般约 5 分钟后恢复，反复触发后可能需要 40 分钟以上；等待期间不要重复调用东方财富的行情接口，否则会延长限流。
+[2026-12-17 02:16:28] 东财ETF行情不可用，尝试腾讯源
+[2026-12-17 02:16:37] 银行ETF: 收盘 1.481 | PE 7.42 分位 1Y 87.1% / 3Y 92.3% / 5Y 95.4% (n=250/750/1250) | 官方PE 2959条 | 决策 59分[100%] 状态「持有观察」| 闸门 warn（数据源降级）
+[2026-12-17 02:16:37] 银行ETF: 价格历史已积累 1348 条 -> price_history_516310.csv
+[2026-12-17 02:16:37] 银行ETF: 指数历史已积累 5334 条 -> index_history_399986.csv
+[2026-12-17 02:16:40] [数据源] 东财ETF行情 2次尝试均失败: Push2RateLimitError: 东方财富 push2 行情服务器断开了连接，通常是短时间内请求过多，当前 IP 被临时限流。首次限流一般约 5 分钟后恢复，反复触发后可能需要 40 分钟以上；等待期间不要重复调用东方财富的行情接口，否则会延长限流。
+[2026-12-17 02:16:40] 东财ETF行情不可用，尝试腾讯源
+[2026-12-17 02:16:54] 煤炭ETF: 收盘 1.224 | PE 16.23 分位 1Y 35.3% / 3Y 78.5% / 5Y 87.1% (n=250/750/1250) | 官方PE 3841条 | 决策 31分[100%] 状态「暂停新增」| 闸门 warn（数据源降级）
+[2026-12-17 02:16:54] 煤炭ETF: 价格历史已积累 1650 条 -> price_history_515220.csv
+[2026-12-17 02:16:54] 煤炭ETF: 指数历史已积累 5334 条 -> index_history_000820.csv
+[2026-12-17 02:16:57] [数据源] 东财ETF行情 2次尝试均失败: Push2RateLimitError: 东方财富 push2 行情服务器断开了连接，通常是短时间内请求过多，当前 IP 被临时限流。首次限流一般约 5 分钟后恢复，反复触发后可能需要 40 分钟以上；等待期间不要重复调用东方财富的行情接口，否则会延长限流。
+[2026-12-17 02:16:57] 东财ETF行情不可用，尝试腾讯源
+[2026-12-17 02:17:01] [数据源] 东财指数行情 2次尝试均失败: AttributeError: index_zh_a_hist 已在 1.20.44 更名为 index_zh_hist_em，请改用 ak.index_zh_hist_em；参数与返回的列也可能有调整，用 ak.interface_info("index_zh_hist
+[2026-12-17 02:17:01] 东财指数行情不可用，尝试新浪源
+[2026-12-17 02:17:01] [数据源] 新浪指数行情 1次尝试均失败: AttributeError: stock_zh_index_daily 已在 1.20.44 更名为 index_zh_daily_sina，请改用 ak.index_zh_daily_sina；参数与返回的列也可能有调整，用 ak.interface_info("in
+[2026-12-17 02:17:01] 新浪指数行情不可用，尝试腾讯源
+[2026-12-17 02:17:01] [数据源] 腾讯指数行情 1次尝试均失败: AttributeError: stock_zh_index_daily_tx 已在 1.20.44 更名为 index_zh_daily_tx，请改用 ak.index_zh_daily_tx；参数与返回的列也可能有调整，用 ak.interface_info("ind
+[2026-12-17 02:17:01] 自由现金流ETF 指数日线缺失，停止生成日频PE估算，避免复权ETF价格冒充指数点位
+[2026-12-17 02:17:01] 自由现金流ETF 日频PE序列不足(样本0)，分位不可用
+[2026-12-17 02:17:07] 自由现金流ETF: 收盘 1.124 | PE 12.97 分位 1Y None% / 3Y None% / 5Y None% (n=None/None/None) | 官方PE 2829条 | 决策 50分[100%] 状态「暂停新增」| 闸门 warn（估值口径陈旧 43 天；数据源降级）
+[2026-12-17 02:17:07] 自由现金流ETF: 价格历史已积累 440 条 -> price_history_159201.csv
+[2026-12-17 02:17:10] [数据源] 东财ETF行情 2次尝试均失败: Push2RateLimitError: 东方财富 push2 行情服务器断开了连接，通常是短时间内请求过多，当前 IP 被临时限流。首次限流一般约 5 分钟后恢复，反复触发后可能需要 40 分钟以上；等待期间不要重复调用东方财富的行情接口，否则会延长限流。
+[2026-12-17 02:17:10] 东财ETF行情不可用，尝试腾讯源
+[2026-12-17 02:17:16] 红利低波ETF: 收盘 1.203 | PE 8.28 分位 1Y 81.9% / 3Y 91.1% / 5Y 94.6% (n=250/750/1250) | 官方PE 3311条 | 决策 58分[100%] 状态「持有观察」| 闸门 warn（数据源降级）
+[2026-12-17 02:17:16] 红利低波ETF: 价格历史已积累 728 条 -> price_history_563020.csv
+[2026-12-17 02:17:16] 红利低波ETF: 指数历史已积累 5092 条 -> index_history_H30269.csv
+[2026-12-17 02:17:16] 组合相关性(近250个交易日日收益): {'沪深300ETF×中证A500ETF': 0.976, '沪深300ETF×国债ETF': -0.127, '沪深300ETF×货币ETF': -0.048, '沪深300ETF×黄金ETF': 0.467, '沪深300ETF×红利ETF': 0.233, '沪深300ETF×银行ETF': -0.227, '沪深300ETF×煤炭ETF': 0.098, '沪深300ETF×自由现金流ETF': 0.486, '沪深300ETF×红利低波ETF': -0.033, '中证A500ETF×国债ETF': -0.102, '中证A500ETF×货币ETF': -0.064, '中证A500ETF×黄金ETF': 0.482, '中证A500ETF×红利ETF': 0.163, '中证A500ETF×银行ETF': -0.345, '中证A500ETF×煤炭ETF': 0.053, '中证A500ETF×自由现金流ETF': 0.443, '中证A500ETF×红利低波ETF': -0.139, '国债ETF×货币ETF': 0.013, '国债ETF×黄金ETF': 0.027, '国债ETF×红利ETF': 0.004, '国债ETF×银行ETF': -0.006, '国债ETF×煤炭ETF': 0.028, '国债ETF×自由现金流ETF': -0.05, '国债ETF×红利低波ETF': 0.036, '货币ETF×黄金ETF': -0.007, '货币ETF×红利ETF': -0.033, '货币ETF×银行ETF': 0.028, '货币ETF×煤炭ETF': 0.006, '货币ETF×自由现金流ETF': -0.043, '货币ETF×红利低波ETF': 0.011, '黄金ETF×红利ETF': 0.355, '黄金ETF×银行ETF': 0.033, '黄金ETF×煤炭ETF': 0.15, '黄金ETF×自由现金流ETF': 0.538, '黄金ETF×红利低波ETF': 0.222, '红利ETF×银行ETF': 0.49, '红利ETF×煤炭ETF': 0.732, '红利ETF×自由现金流ETF': 0.754, '红利ETF×红利低波ETF': 0.74, '银行ETF×煤炭ETF': 0.206, '银行ETF×自由现金流ETF': 0.228, '银行ETF×红利低波ETF': 0.832, '煤炭ETF×自由现金流ETF': 0.525, '煤炭ETF×红利低波ETF': 0.425, '自由现金流ETF×红利低波ETF': 0.544, '_n': 250}
+[2026-12-17 02:17:16] 组合风险引擎: 年化波动 9.709% / MDD -9.11% / 压力情景 6 个
+[2026-12-17 02:17:16] 三层纪律: 维持 / 限制加仓 / 触发
+[2026-12-17 02:17:38] ETF质量评估: 10 只 / 持仓穿透重合对 20 个
+[2026-12-17 02:17:38] 策略研究: 2 只核心标的六基准+滚动验证完成
+[2026-12-17 02:17:41] V5 分层完成: 评分 10 只 / 风险 低风险 / 决策 10 条（暂停 0）/ 库表 20 / 验收 9/10 通过
+[2026-12-17 02:17:41] 看板已生成: /home/runner/work/etf-monitor-V3/etf-monitor-V3/output/etf_dashboard.html
